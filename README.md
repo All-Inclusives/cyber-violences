@@ -37,6 +37,7 @@ Marianne).
 │   ├── js/fiche.js       Rendu d’une fiche
 │   ├── fonts/            Marianne (Regular, Italic, Medium, Bold, ExtraBold)
 │   └── img/              Marque, QR code et affiches
+|   -- logo/             Logo de la collection All Inclusive
 ├── data/
 │   ├── slides.json       Contenu des 17 écrans
 │   └── dictionnaire.json Contenu des 49 fiches

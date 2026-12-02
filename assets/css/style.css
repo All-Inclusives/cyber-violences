@@ -3877,3 +3877,68 @@ body.mode-presentation .deck__scene {
   text-decoration-thickness: 0.07em;
   text-underline-offset: 0.13em;
 }
+
+
+/* --- Signature : collection All Inclusive --------------------------------- */
+.signature {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 20px);
+  margin: 24px 0 4px;
+  padding: 16px clamp(16px, 2.4vw, 22px);
+  background: #ed7203;
+  border-radius: var(--r-m);
+}
+.signature__logo {
+  flex-shrink: 0;
+  width: 62px;
+  height: 62px;
+  padding: 4px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  transition: transform 0.2s var(--ease);
+}
+.signature__logo:hover {
+  transform: scale(1.04);
+}
+.signature__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.signature__texte {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #161616;
+}
+.signature__texte strong {
+  color: #161616;
+  font-weight: 800;
+}
+.pied .signature__texte a {
+  color: #161616;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.pied .signature__texte a:hover {
+  text-decoration-thickness: 2px;
+}
+@media (max-width: 560px) {
+  .signature {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .signature__logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+  }
+}
