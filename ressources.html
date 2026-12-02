@@ -336,12 +336,18 @@
           <h3>Emporter le site avec soi</h3>
           <p>
             Cette adresse est stable : projetez-la, imprimez-la sur la fiche-mémo ou
-            faites-la scanner en fin de réunion. Le site s’ouvre sur mobile, sans
-            installation ni compte.
+            faites-la scanner en fin de réunion. Le bouton <strong>« Afficher le QR en grand »</strong>
+            l’ouvre en grand format, lisible du fond d’une salle.
           </p>
           <a class="partage-carte__url" href="https://all-inclusives.github.io/cyber-violences/">
             all-inclusives.github.io/cyber-violences
           </a>
+        </div>
+        <div class="partage-carte__action">
+          <button class="btn btn--fantome" type="button" id="ouvrir-qr">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 2H2v4M10 2h4v4M14 10v4h-4M2 10v4h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Afficher le QR en grand
+          </button>
         </div>
       </div>
     </div>
@@ -417,6 +423,75 @@
   </div>
 </footer>
 
+
+<div class="qr-plein" id="qr-plein" role="dialog" aria-modal="true" aria-labelledby="qr-plein-titre" hidden>
+  <div class="qr-plein__boite">
+    <div class="qr-plein__entete">
+      <p class="qr-plein__titre" id="qr-plein-titre">Scannez pour ouvrir le site</p>
+      <button class="qr-plein__fermer" type="button" id="qr-plein-fermer" aria-label="Fermer">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <img id="qr-plein-image" src="assets/img/qr-site.svg" alt="QR code du site all-inclusives.github.io/cyber-violences" width="1080" height="1080">
+    <p class="qr-plein__url">all-inclusives.github.io/cyber-violences</p>
+    <div class="qr-plein__actions">
+      <button class="btn btn--fantome" type="button" id="qr-plein-fullscreen">Plein écran</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var declencheur = document.getElementById("ouvrir-qr");
+    var voile = document.getElementById("qr-plein");
+    if (!declencheur || !voile) return;
+
+    var boite = voile.querySelector(".qr-plein__boite");
+    var boutonFermer = document.getElementById("qr-plein-fermer");
+    var boutonPlein = document.getElementById("qr-plein-fullscreen");
+
+    function ouvrir() {
+      voile.hidden = false;
+      document.body.style.overflow = "hidden";
+      boutonFermer.focus();
+    }
+
+    function fermer() {
+      if (document.fullscreenElement) document.exitFullscreen();
+      voile.hidden = true;
+      document.body.style.overflow = "";
+      declencheur.focus();
+    }
+
+    // Lien direct pour la salle : ressources.html?qr=1 ouvre le QR en grand
+    if (/[?&]qr=1/.test(window.location.search)) ouvrir();
+
+    declencheur.addEventListener("click", ouvrir);
+    boutonFermer.addEventListener("click", fermer);
+    voile.addEventListener("click", function (e) {
+      if (e.target === voile) fermer();
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || voile.hidden) return;
+      // En plein écran, Échap sort d'abord du plein écran (géré par le navigateur)
+      if (document.fullscreenElement) return;
+      fermer();
+    });
+
+    boutonPlein.addEventListener("click", function () {
+      if (!document.fullscreenElement) {
+        if (boite.requestFullscreen) boite.requestFullscreen();
+      } else {
+        document.exitFullscreen();
+      }
+    });
+
+    document.addEventListener("fullscreenchange", function () {
+      boutonPlein.textContent = document.fullscreenElement ? "Quitter le plein écran" : "Plein écran";
+    });
+  })();
+</script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>
