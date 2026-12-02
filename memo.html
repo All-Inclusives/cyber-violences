@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche-mémo — Recueillir la preuve d’un cyberharcèlement</title>
+<meta name="description" content="Fiche-mémo à imprimer : la règle d'or de la preuve, les trois réflexes, une capture valide, les moyens de capture alternatifs et la chaîne d'action pHARe.">
+<meta name="theme-color" content="#000091">
+<link rel="icon" href="assets/img/marque.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Marianne-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/fonts/Marianne-ExtraBold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .memo-bandeau {
+    background: var(--bleu-nuit);
+    color: #cfcfe6;
+    padding-block: 18px;
+  }
+  .memo-bandeau__inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 900px;
+    margin-inline: auto;
+    padding-inline: var(--gouttiere);
+    font-size: 0.85rem;
+  }
+  .memo-bandeau strong { color: #fff; }
+
+  .memo-fond {
+    background: var(--papier-2);
+    padding-block: clamp(18px, 3vw, 34px) clamp(40px, 6vw, 70px);
+  }
+
+  .memo {
+    max-width: 900px;
+    margin-inline: auto;
+    background: #fff;
+    border: 1px solid var(--bord);
+    border-radius: 6px;
+    box-shadow: var(--ombre-2);
+    padding: clamp(22px, 4vw, 46px) clamp(20px, 4.5vw, 52px);
+    color: #1e1e26;
+  }
+
+  .memo__entete {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--bleu);
+    margin-bottom: 22px;
+  }
+  .memo__marque {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bleu);
+  }
+  .memo__marque img { width: 26px; height: 26px; }
+  .memo__date {
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gris);
+    text-align: right;
+  }
+
+  .memo h1 {
+    font-size: clamp(1.5rem, 3.2vw, 2.15rem);
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  .memo__chapo {
+    font-size: 0.96rem;
+    color: var(--gris);
+    max-width: 60ch;
+    margin-bottom: 24px;
+  }
+
+  .memo__regle {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: var(--rouge-tint);
+    border-left: 5px solid var(--rouge-vif);
+    border-radius: 0 8px 8px 0;
+    padding: 14px 18px;
+    margin-bottom: 26px;
+  }
+  .memo__regle strong {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rouge);
+    margin-bottom: 4px;
+  }
+  .memo__regle p {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #6d0c11;
+    line-height: 1.35;
+  }
+
+  .memo h2 {
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--bleu);
+    margin: 26px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--bord);
+  }
+  .memo h2:first-of-type { margin-top: 0; }
+
+  .memo__grille3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .memo__etape {
+    border: 1px solid var(--bord);
+    border-radius: 8px;
+    padding: 14px 15px;
+    background: #fdfcf9;
+  }
+  .memo__etape span {
+    display: inline-grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--bleu);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+  .memo__etape strong {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 3px;
+  }
+  .memo__etape p {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: #4d4d58;
+  }
+
+  .memo__liste {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .memo__liste li {
+    position: relative;
+    padding-left: 26px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin: 0;
+  }
+  .memo__liste li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.52em;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    background: var(--jaune);
+  }
+  .memo__liste b { color: var(--encre); }
+
+  .memo__encart {
+    background: var(--jaune-tint);
+    border: 1px solid #efe0b0;
+    border-radius: 8px;
+    padding: 14px 18px;
+  }
+  .memo__encart p {
+    margin: 0 0 8px;
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+  .memo__encart p:last-child { margin-bottom: 0; }
+
+  .memo__chaine {
+    display: grid;
+    gap: 8px;
+  }
+  .memo__niveau {
+    display: grid;
+    grid-template-columns: 108px 1fr;
+    gap: 12px;
+    align-items: baseline;
+    padding: 9px 13px;
+    border-radius: 7px;
+    background: #f7f6f1;
+    border: 1px solid #e8e5da;
+    font-size: 0.86rem;
+    line-height: 1.4;
+  }
+  .memo__niveau b {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bleu);
+  }
+  .memo__niveau--3 { background: var(--bleu-nuit); border-color: var(--bleu-nuit); color: #d8d8ec; }
+  .memo__niveau--3 b { color: var(--jaune); }
+
+  .memo__contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 34px;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 6px;
+  }
+  .memo__contacts dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 5px 14px;
+    margin: 0;
+    font-size: 0.86rem;
+  }
+  .memo__contacts dt { font-weight: 800; color: var(--encre); }
+  .memo__contacts dd { margin: 0; color: #4d4d58; }
+  .memo__qr { text-align: center; }
+  .memo__qr img { width: 88px; height: 88px; margin: 0 auto 4px; }
+  .memo__qr span { font-size: 0.62rem; color: var(--gris); display: block; max-width: 120px; }
+
+  .memo__pied {
+    margin-top: 24px;
+    padding-top: 12px;
+    border-top: 1px solid var(--bord);
+    font-size: 0.68rem;
+    line-height: 1.45;
+    color: var(--gris);
+  }
+
+  @media (max-width: 720px) {
+    .memo__grille3 { grid-template-columns: 1fr; }
+    .memo__niveau { grid-template-columns: 1fr; gap: 2px; }
+    .memo__contacts { justify-content: flex-start; }
+  }
+
+  @page {
+    size: A4;
+    margin: 13mm 13mm 11mm;
+  }
+
+  @media print {
+    html, body {
+      background: #fff !important;
+      font-size: 10pt;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .entete, .pied, .memo-bandeau, .no-print { display: none !important; }
+    .memo-fond { padding: 0 !important; background: #fff !important; }
+    .memo {
+      max-width: none;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0;
+    }
+    .memo h1 { font-size: 19pt; }
+    .memo__chapo { font-size: 9pt; margin-bottom: 14px; }
+    .memo__regle { margin-bottom: 16px; padding: 10px 14px; }
+    .memo h2 { font-size: 8pt; margin: 16px 0 8px; }
+    .memo__etape, .memo__encart, .memo__niveau { page-break-inside: avoid; break-inside: avoid; }
+    .memo__grille3 { gap: 8px; }
+    .memo__etape { padding: 10px 11px; }
+    .memo__etape strong { font-size: 9pt; }
+    .memo__etape p, .memo__liste li, .memo__encart p { font-size: 8.2pt; }
+    .memo__niveau { font-size: 8.2pt; padding: 6px 10px; }
+    .memo__contacts dl { font-size: 8.2pt; }
+    .memo__qr img { width: 74px; height: 74px; }
+    .memo__pied { font-size: 6.6pt; margin-top: 14px; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<a class="saut-contenu" href="#memo">Aller à la fiche</a>
+
+<header class="entete">
+  <div class="entete__inner">
+    <a class="marque" href="index.html">
+      <img class="marque__logo" src="assets/img/marque.svg" alt="" width="38" height="38">
+      <span class="marque__texte">
+        <span class="marque__nom">Cyberviolences</span>
+        <span class="marque__sous">Comprendre · Dialoguer · Agir</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav-principal" aria-label="Navigation principale">
+      <a class="nav__lien" href="index.html">Accueil</a>
+      <a class="nav__lien" href="presentation.html">Le diaporama</a>
+      <a class="nav__lien" href="dictionnaire.html">Le dictionnaire</a>
+      <a class="nav__lien" href="ressources.html">Ressources</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-principal"><span></span></button>
+  </div>
+</header>
+
+<div class="memo-bandeau no-print">
+  <div class="memo-bandeau__inner">
+    <span><strong>Fiche-mémo</strong> — à distribuer en fin de réunion parents.</span>
+    <button class="btn btn--petit" type="button" id="imprimer" style="--btn-bg:#fff;--btn-fg:var(--bleu);">
+      Imprimer / enregistrer en PDF
+    </button>
+  </div>
+</div>
+
+<main class="memo-fond">
+  <article class="memo" id="memo">
+
+    <div class="memo__entete">
+      <span class="memo__marque">
+        <img src="assets/img/marque.svg" alt="">
+        Programme pHARe
+      </span>
+      <span class="memo__date">Fiche-mémo · décembre 2026</span>
+    </div>
+
+    <h1>Recueillir la preuve d’un cyberharcèlement</h1>
+    <p class="memo__chapo">
+      Ce qu’il faut faire dans les dix minutes qui suivent — et ce qu’il ne faut surtout pas faire.
+      Une page à garder, à afficher à la vie scolaire, à remettre aux parents.
+    </p>
+
+    <div class="memo__regle">
+      <div>
+        <strong>La règle d’or</strong>
+        <p>Ne jamais supprimer, ne jamais bloquer avant d’avoir archivé. Effacer un message détruit la preuve et empêche toute action disciplinaire ou pénale.</p>
+      </div>
+    </div>
+
+    <h2>1. Les trois réflexes, dans cet ordre</h2>
+    <div class="memo__grille3">
+      <div class="memo__etape">
+        <span>1</span>
+        <strong>Ne pas répondre</strong>
+        <p>Répondre alimente l’algorithme et donne à l’auteur ce qu’il cherche. On coupe le contact, on ne supprime rien.</p>
+      </div>
+      <div class="memo__etape">
+        <span>2</span>
+        <strong>Conserver</strong>
+        <p>Capturer, puis archiver dans le coffre-fort du 3018. La preuve doit être datée et infalsifiable.</p>
+      </div>
+      <div class="memo__etape">
+        <span>3</span>
+        <strong>Signaler</strong>
+        <p>Bouton « Signaler » de la plateforme, puis 3018. Pharos si le contenu est manifestement illicite.</p>
+      </div>
+    </div>
+
+    <h2>2. Une capture valide montre toujours</h2>
+    <ul class="memo__liste">
+      <li><b>La date et l’heure exactes</b> — visibles sans avoir à les recopier.</li>
+      <li><b>L’identifiant exact</b> — le pseudo complet ou l’URL du profil (@nom_utilisateur).</li>
+      <li><b>Le contexte entier</b> — ne jamais couper une phrase au milieu, ni recadrer l’échange.</li>
+      <li><b>Pour un long fil</b> — une vidéo d’écran en défilement continu vaut mieux que dix captures.</li>
+    </ul>
+
+    <h2>3. Si la capture est risquée</h2>
+    <div class="memo__encart">
+      <p><b>Message éphémère, contenu qui disparaît dès qu’on le capture, ou vous n’êtes pas à l’aise avec la technique&nbsp;?</b></p>
+      <p>
+        Faites photographier l’écran avec le téléphone d’un ami ou d’un parent — la preuve est figée
+        avant que le message ne s’efface. À défaut, <b>photocopiez l’écran déverrouillé</b> sur une
+        imprimante. C’est basique, et ça fonctionne.
+      </p>
+    </div>
+
+    <h2>4. Où archiver</h2>
+    <p style="font-size:.9rem;line-height:1.5;margin:0;">
+      L’application <b>3018</b> (gratuite) contient un coffre-fort numérique : les captures y sont
+      horodatées et conservées même si l’auteur supprime son compte ou ses messages. C’est ce
+      coffre-fort qui fait la différence entre « un message » et « une preuve ».
+    </p>
+
+    <h2>5. La chaîne d’action</h2>
+    <div class="memo__chaine">
+      <div class="memo__niveau">
+        <b>Niveau 1 — l’élève</b>
+        <span>Détecte, capture, alerte un adulte de confiance ou un élève ambassadeur.</span>
+      </div>
+      <div class="memo__niveau">
+        <b>Niveau 2 — l’établissement</b>
+        <span>Le référent harcèlement consigne les faits dans un dossier confidentiel et objective leur répétition, critère légal du harcèlement.</span>
+      </div>
+      <div class="memo__niveau memo__niveau--3">
+        <b>Niveau 3 — les recours</b>
+        <span>Cellule pHARe, saisine du 3018 pour l’appui juridique, signalement Pharos pour les contenus illicites graves.</span>
+      </div>
+    </div>
+
+    <h2>6. Qui contacter</h2>
+    <div class="memo__contacts">
+      <dl>
+        <dt>3018</dt>
+        <dd>7j/7, 9 h – 23 h · gratuit et anonyme · 3018.fr</dd>
+        <dt>Pharos</dt>
+        <dd>internet-signalement.gouv.fr · contenus illicites</dd>
+        <dt>CNIL</dt>
+        <dd>Droit à l’effacement des données d’un mineur (art. 51) · cnil.fr</dd>
+        <dt>Établissement</dt>
+        <dd>Référent harcèlement pHARe, CPE, direction</dd>
+      </dl>
+      <div class="memo__qr">
+        <img src="assets/img/qr-site.png" alt="QR code du site" width="984" height="984">
+        <span>Diaporama, dictionnaire et affiches</span>
+      </div>
+    </div>
+
+    <p class="memo__pied">
+      Fiche-mémo éditée dans le cadre du programme pHARe — décembre 2026. Document de sensibilisation :
+      il ne constitue pas un avis juridique. En cas de situation réelle, le 3018 reste le premier réflexe.
+      Version en ligne et sources : all-inclusives.github.io/cyber-violences
+    </p>
+  </article>
+</main>
+
+<footer class="pied no-print">
+  <div class="enveloppe">
+    <div class="pied__bas" style="border-top:0;">
+      <p style="margin:0;">© <span data-annee>2026</span> — Programme pHARe. Typographie Marianne.</p>
+      <div class="pied__fin">
+        <a href="presentation.html">Le diaporama</a>
+        <a href="ressources.html">Ressources</a>
+        <a href="dictionnaire.html">Le dictionnaire</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+<script>
+  document.getElementById("imprimer").addEventListener("click", function () {
+    window.print();
+  });
+</script>
+</body>
+</html>

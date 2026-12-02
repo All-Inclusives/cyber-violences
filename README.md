@@ -26,6 +26,7 @@ Marianne).
 ├── dictionnaire.html     Nuage de mots + recherche + liste des 44 fiches
 ├── fiche.html            Gabarit d’une fiche, alimenté par ?t=<identifiant>
 ├── ressources.html       Contacts, cadre légal, sources des chiffres
+├── memo.html             Fiche-mémo A4 imprimable (recueil de la preuve)
 ├── 404.html              Page d’erreur
 ├── .nojekyll             Empêche GitHub de retraiter les fichiers avec Jekyll
 ├── assets/

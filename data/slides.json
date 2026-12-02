@@ -67,11 +67,31 @@
    "eyebrow": "Programme pHARe",
    "titre": "Ensemble contre les cyberviolences",
    "sousTitre": "Outils, prévention et action partagée au collège.",
-   "mentions": [
-    "Élèves ambassadeurs",
-    "Équipe pHARe",
-    "Parents"
-   ]
+   "pyramide": {
+    "titre": "Qui intervient, à quel niveau",
+    "niveaux": [
+     {
+      "niveau": "Académie",
+      "titre": "Référents harcèlement académiques",
+      "detail": "Conseil du recteur ou de la rectrice"
+     },
+     {
+      "niveau": "Département — DSDEN",
+      "titre": "Référents départementaux",
+      "detail": ""
+     },
+     {
+      "niveau": "EPLE",
+      "titre": "Référent harcèlement de l’établissement",
+      "detail": ""
+     },
+     {
+      "niveau": "EPLE",
+      "titre": "Élèves ambassadeurs",
+      "detail": ""
+     }
+    ]
+   }
   },
   {
    "n": 2,
@@ -107,13 +127,25 @@
      "tag": "Urgence",
      "titre": "L’accompagnement",
      "surtitre": "Le 3018",
-     "texte": "Signalement, soutien psychologique et juridique. Sécurisation des preuves."
+     "texte": "Signalement, soutien psychologique et juridique. Sécurisation des preuves.",
+     "liens": [
+      {
+       "label": "3018.fr — le site officiel",
+       "url": "https://3018.fr"
+      }
+     ]
     },
     {
      "tag": "Droits",
      "titre": "L’éducation",
      "surtitre": "La CNIL",
-     "texte": "Maîtrise de l’e-réputation, protection des données personnelles, cadre légal de retrait."
+     "texte": "Maîtrise de l’e-réputation, protection des données personnelles, cadre légal de retrait.",
+     "liens": [
+      {
+       "label": "cnil.fr — la CNIL",
+       "url": "https://www.cnil.fr"
+      }
+     ]
     }
    ]
   },
@@ -128,7 +160,8 @@
     "La vulnérabilité",
     "La protection probatoire"
    ],
-   "texte": "L’application 3018 permet de stocker les captures d’écran de manière sécurisée et infalsifiable, transformant un simple message en preuve juridique irréfutable."
+   "texte": "L’application 3018 permet de stocker les captures d’écran de manière sécurisée et infalsifiable, transformant un simple message en preuve juridique irréfutable.",
+   "illustration": "coffre"
   },
   {
    "n": 5,
@@ -139,12 +172,28 @@
     {
      "tag": "Éduquer",
      "titre": "Sensibilisation",
-     "texte": "Kits de sensibilisation ludo-pédagogiques pour aborder l’e-réputation."
+     "texte": "Kits de sensibilisation ludo-pédagogiques pour aborder l’e-réputation.",
+     "liens": [
+      {
+       "label": "Ressources 11-15 ans de la CNIL",
+       "url": "https://www.cnil.fr/fr/prudence-internet-ressources-11-15-ans"
+      }
+     ]
     },
     {
      "tag": "Agir",
      "titre": "Action légale",
-     "texte": "Actionner les retraits de contenus rapides via les réglementations (loi SREN, DSA)."
+     "texte": "Actionner les retraits de contenus rapides via les réglementations (loi SREN, DSA).",
+     "liens": [
+      {
+       "label": "Demander un retrait — 3018.fr",
+       "url": "https://3018.fr"
+      },
+      {
+       "label": "Droit à l’effacement d’un mineur (art. 51)",
+       "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037823120"
+      }
+     ]
     }
    ],
    "punchline": "Reprendre le contrôle sur ses données personnelles n’est pas une option, c’est un droit."
@@ -164,7 +213,8 @@
     "surtitre": "Le cloaking",
     "texte": "La réalité : messagerie cachée ou contournement des filtres."
    },
-   "legende": "Le cloaking — l’utilisation d’applications déguisées pour déjouer la vigilance parentale."
+   "legende": "Le cloaking — l’utilisation d’applications déguisées pour déjouer la vigilance parentale.",
+   "telephones": true
   },
   {
    "n": 7,
@@ -233,11 +283,31 @@
    ],
    "astuce": "Pour les longs fils de discussion, privilégier un enregistrement vidéo de l’écran (scroll fluide) plutôt que de multiples captures.",
    "apercu": {
-    "titre": "Contact",
+    "heure": "21:47",
+    "date": "jeu. 3 déc.",
+    "reseau": "Messages",
+    "contact": "@kevin_2a",
     "messages": [
-     "Salut, tu vas bien ?",
-     "Oui ça va, et toi ?",
-     "Super, on se voit tout à l’heure ?"
+     {
+      "texte": "t’es où ?",
+      "type": "neutre"
+     },
+     {
+      "texte": "tu réponds jamais",
+      "type": "neutre"
+     },
+     {
+      "texte": "t’es vraiment une honte",
+      "type": "agressif"
+     },
+     {
+      "texte": "tout le monde te déteste",
+      "type": "agressif"
+     },
+     {
+      "texte": "on va s’occuper de toi à la sortie",
+      "type": "menace"
+     }
     ]
    }
   },
@@ -262,7 +332,11 @@
      "titre": "Les recours — mobilisation",
      "texte": "Activation de la cellule pHARe, saisine du 3018 (appui juridique) et signalement sur la plateforme Pharos pour les contenus illicites graves."
     }
-   ]
+   ],
+   "astuce": {
+    "titre": "Si la capture est risquée",
+    "texte": "Vous n’êtes pas sûr de vous, ou le message peut disparaître dès qu’on le capture ? Photographiez l’écran avec le téléphone d’un ami ou d’un parent, ou photocopiez-le. C’est basique, et ça fonctionne."
+   }
   },
   {
    "n": 11,
@@ -283,7 +357,9 @@
     {
      "label": "Fiche-mémo",
      "valeur": "Le guide du recueil de la preuve",
-     "detail": "À distribuer aujourd’hui."
+     "detail": "À distribuer aujourd’hui.",
+     "lien": "memo.html",
+     "lienLabel": "Ouvrir la fiche-mémo"
     }
    ],
    "punchline": "Les outils sont à notre disposition. Notre meilleure arme reste notre alliance : élèves et adultes, ensemble pour un espace numérique serein."
@@ -328,6 +404,12 @@
      "texte": "Elle donne aux parents un argument légitime pour dire « non ». La pédagogie ne remplace pas la règle : elle lui donne du sens.",
      "tag": "Argument d’autorité"
     }
+   ],
+   "glossaire": [
+    {
+     "terme": "VPN",
+     "def": "réseau privé virtuel : chiffre la connexion et masque l’adresse IP en passant par un serveur distant."
+    }
    ]
   },
   {
@@ -369,6 +451,16 @@
      "titre": "Comptes « poubelles »",
      "texte": "Minoritaire, mais le VPN donne un sentiment d’impunité qui favorise la désinhibition et le harcèlement sous anonymat.",
      "tag": "Point de vigilance"
+    }
+   ],
+   "glossaire": [
+    {
+     "terme": "VPN",
+     "def": "réseau privé virtuel : chiffre la connexion et masque l’adresse IP en passant par un serveur distant."
+    },
+    {
+     "terme": "Ban IP",
+     "def": "blocage de l’adresse de connexion d’un joueur par le serveur d’un jeu."
     }
    ]
   },
@@ -412,6 +504,24 @@
      "texte": "CSIRO : sur 283 applis VPN Android, 75 % intégraient des bibliothèques de pistage tierces et 38 % du malware ou du malvertising.",
      "tag": "38 % à risque"
     }
+   ],
+   "glossaire": [
+    {
+     "terme": "Identifiant publicitaire",
+     "def": "numéro unique attribué à l’appareil pour suivre et cibler la publicité."
+    },
+    {
+     "terme": "DNS",
+     "def": "service qui traduit le nom d’un site en adresse technique."
+    },
+    {
+     "terme": "Malware",
+     "def": "logiciel malveillant (virus, espion, rançon)."
+    },
+    {
+     "terme": "Malvertising",
+     "def": "publicité piégée qui installe un logiciel malveillant."
+    }
    ]
   },
   {
@@ -454,6 +564,12 @@
      "texte": "Surtout sur iOS : prend l’allure d’un dossier banal « Mes Utilitaires ». Prend une photo de l’intrus et enregistre sa position GPS.",
      "tag": "Dossier système"
     }
+   ],
+   "glossaire": [
+    {
+     "terme": "Cloaking",
+     "def": "application déguisée : elle cache un espace privé derrière une fausse interface."
+    }
    ]
   },
   {
@@ -495,6 +611,12 @@
      "titre": "Parallel Space",
      "texte": "Outil de clonage légitime détourné pour créer un second compte caché (Snapchat, Instagram, TikTok). iOS 18 et Android 15 proposent aussi des espaces privés natifs.",
      "tag": "Clone d’application"
+    }
+   ],
+   "glossaire": [
+    {
+     "terme": "Cloaking",
+     "def": "application déguisée : elle cache un espace privé derrière une fausse interface."
     }
    ]
   },
