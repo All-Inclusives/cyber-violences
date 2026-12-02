@@ -1,7 +1,7 @@
 {
  "meta": {
   "titre": "Dictionnaire du cyberharcèlement et des pratiques numériques",
-  "sousTitre": "44 mots pour comprendre ce que vivent les jeunes en ligne",
+  "sousTitre": "49 mots pour comprendre ce que vivent les jeunes en ligne",
   "source": "dictionnaire_complet_cyberharcelement_phare.xlsx",
   "maj": "décembre 2026",
   "categories": {
@@ -17,6 +17,12 @@
     "label": "Usages & plateformes",
     "couleur": "violet"
    }
+  },
+  "total": 49,
+  "comptes": {
+   "harcelement": 20,
+   "pratique": 20,
+   "plateforme": 9
   }
  },
  "entrees": [
@@ -330,6 +336,20 @@
    "recherche": "recommendation algorithm  algorithme de recommandation programme informatique (notamment sur tiktok, youtube shorts, instagram reels) qui analyse chaque seconde passee sur une video pour proposer en boucle des contenus similaires et capter l'attention.  "
   },
   {
+   "id": "ban-ip",
+   "categorie": "pratique",
+   "terme": "Ban IP",
+   "termeSource": "Ban IP (bannissement d’adresse IP)",
+   "alias": "Bannissement d’adresse IP",
+   "mot": "Ban IP",
+   "trad": "Bannissement d’adresse de connexion",
+   "definition": "Blocage, par un serveur de jeu ou un site, de l’adresse de connexion d’un utilisateur : il ne peut plus se connecter depuis son réseau. Changer d’adresse — avec un VPN — suffit à contourner le blocage.",
+   "exemple": "Sur les jeux en ligne (Fortnite, Roblox, Valorant), un joueur sanctionné peut être banni par adresse IP. Le réflexe est alors d’installer un VPN pour changer d’adresse et revenir jouer.",
+   "conseils": "Un ban IP n’est pas une sanction éducative, c’est une barrière technique — et elle se contourne. La question utile n’est pas « comment revenir » mais « qu’est-ce qui a déclenché la sanction ».",
+   "reflexes": "Contourner un ban avec un VPN ne te protège pas : tes données passent par un opérateur inconnu. Comprendre la sanction vaut mieux que la contourner.",
+   "recherche": "ban ip bannissement d’adresse ip bannissement d’adresse de connexion blocage, par un serveur de jeu ou un site, de l’adresse de connexion d’un utilisateur : il ne peut plus se connecter depuis son reseau. changer d’adresse — avec un vpn — suffit a contourner le blocage."
+  },
+  {
    "categorie": "pratique",
    "terme": "Cloaking",
    "termeSource": "Cloaking",
@@ -356,6 +376,20 @@
    "mot": "Contrôle parental",
    "id": "parental-control",
    "recherche": "parental control  controle parental ensemble de logiciels ou reglages (family link, temps d'ecran apple, options operateurs) permettant de limiter le temps d'usage, filtrer les contenus inappropries et valider le telechargement d'applications.  "
+  },
+  {
+   "id": "dns",
+   "categorie": "pratique",
+   "terme": "DNS",
+   "termeSource": "DNS (Domain Name System)",
+   "alias": "Domain Name System, annuaire des noms de domaine",
+   "mot": "DNS",
+   "trad": "Annuaire des noms de domaine",
+   "definition": "Service qui traduit un nom de site (ex. : exemple.fr) en adresse technique compréhensible par les ordinateurs. C’est l’annuaire d’Internet : sans lui, il faudrait retenir des suites de chiffres.",
+   "exemple": "Un VPN peut rediriger les requêtes DNS vers ses propres serveurs. Si cette redirection fuit hors du tunnel chiffré, le fournisseur d’accès voit quels sites sont consultés, même si le contenu reste chiffré.",
+   "conseils": "Le DNS ne bloque pas un site à lui seul : pour filtrer, il faut un vrai dispositif de contrôle parental. Ce sont deux réglages différents, très souvent confondus.",
+   "reflexes": "Changer de DNS ne rend pas anonyme et ne protège pas tes messages : seul le nom des sites consultés passe par cet annuaire.",
+   "recherche": "dns domain name system, annuaire des noms de domaine annuaire des noms de domaine service qui traduit un nom de site (ex. : exemple.fr) en adresse technique comprehensible par les ordinateurs. c’est l’annuaire d’internet : sans lui, il faudrait retenir des suites de chiffres."
   },
   {
    "categorie": "pratique",
@@ -412,6 +446,48 @@
    "mot": "Géolocalisation",
    "id": "geotagging-snap-map",
    "recherche": "geotagging / snap map  geolocalisation en temps reel partage automatique de sa position geographique precise sur une carte visible par ses contacts (comme la carte snap map) ou integree aux publications.  "
+  },
+  {
+   "id": "identifiant-publicitaire",
+   "categorie": "pratique",
+   "terme": "Identifiant publicitaire",
+   "termeSource": "Identifiant publicitaire (Advertising ID, IDFA, GAID)",
+   "alias": "Advertising ID, IDFA, GAID",
+   "mot": "Identifiant pub.",
+   "trad": "Numéro de suivi publicitaire",
+   "definition": "Numéro unique attribué à un téléphone par son système (Android ou iOS), utilisé pour suivre les usages et cibler la publicité d’une application à l’autre. Il peut être réinitialisé dans les réglages.",
+   "exemple": "Dans l’étude MVPNalyzer (NDSS 2026), 76 des 281 applis VPN Android gratuites testées transmettaient l’identifiant publicitaire de l’appareil à des serveurs tiers.",
+   "conseils": "Sur Android comme sur iOS, l’identifiant publicitaire peut être réinitialisé ou son usage limité dans les réglages de confidentialité. C’est un geste simple, à faire une fois avec l’enfant.",
+   "reflexes": "Réglages → Confidentialité → Publicité : limite le suivi et réinitialise ton identifiant. Ça ne te rend pas invisible, mais ça casse le lien entre tes usages passés et les publicités à venir.",
+   "recherche": "identifiant publicitaire advertising id, idfa, gaid numero de suivi publicitaire numero unique attribue a un telephone par son systeme (android ou ios), utilise pour suivre les usages et cibler la publicite d’une application a l’autre. il peut etre reinitialise dans les reglages."
+  },
+  {
+   "id": "malvertising",
+   "categorie": "pratique",
+   "terme": "Malvertising",
+   "termeSource": "Malvertising (publicité malveillante)",
+   "alias": "Publicité malveillante, publicité piégée",
+   "mot": "Malvertising",
+   "trad": "Publicité malveillante",
+   "definition": "Publicité en ligne piégée : elle redirige vers un faux site, pousse un téléchargement ou exploite une faille du navigateur. Elle peut apparaître sur des sites légitimes, via les régies publicitaires.",
+   "exemple": "Les applications gratuites en sont un vecteur classique : la publicité finance l’application, et certaines campagnes injectent des redirections que l’éditeur ne maîtrise pas.",
+   "conseils": "Un bloqueur de publicités réduit l’exposition, mais le vrai réflexe reste de ne jamais installer un logiciel depuis une bannière, même sur un site connu.",
+   "reflexes": "Une publicité qui promet une application gratuite, un VPN ou des monnaies de jeu est presque toujours un piège. Ferme l’onglet.",
+   "recherche": "malvertising publicite malveillante, publicite piegee publicite malveillante publicite en ligne piegee : elle redirige vers un faux site, pousse un telechargement ou exploite une faille du navigateur. elle peut apparaitre sur des sites legitimes, via les regies publicitaires."
+  },
+  {
+   "id": "malware",
+   "categorie": "pratique",
+   "terme": "Malware",
+   "termeSource": "Malware (logiciel malveillant)",
+   "alias": "Logiciel malveillant, virus, cheval de Troie, rançongiciel",
+   "mot": "Malware",
+   "trad": "Logiciel malveillant",
+   "definition": "Logiciel conçu pour nuire : voler des données, espionner, chiffrer des fichiers contre une rançon ou afficher des publicités intrusives. Il s’installe souvent avec une application « gratuite » ou un lien piégé.",
+   "exemple": "Sur 283 applis VPN Android analysées par le CSIRO en 2016, 38 % présentaient du malware ou du malvertising.",
+   "conseils": "N’installez que depuis les stores officiels, vérifiez l’éditeur et les permissions demandées. Un VPN qui réclame l’accès aux SMS ou aux contacts n’a aucune raison de le faire.",
+   "reflexes": "Si une application demande des permissions sans rapport avec son usage, c’est un signal. Désinstalle-la et change tes mots de passe.",
+   "recherche": "malware logiciel malveillant, virus, cheval de troie, rancongiciel logiciel malveillant logiciel concu pour nuire : voler des donnees, espionner, chiffrer des fichiers contre une rancon ou afficher des publicites intrusives. il s’installe souvent avec une application « gratuite » ou un lien piege."
   },
   {
    "categorie": "pratique",

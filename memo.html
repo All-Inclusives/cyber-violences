@@ -258,6 +258,59 @@
     .memo__contacts { justify-content: flex-start; }
   }
 
+  /* --- Mode gabarit : cadre A4 et zones annotées --- */
+  .memo--gabarit {
+    width: 210mm;
+    max-width: none;
+    min-height: 297mm;
+    padding: 13mm;
+    border: 1px dashed #b5b5c4;
+  }
+  .memo--gabarit [data-zone] {
+    outline: 1px dashed #e1000f;
+    outline-offset: 4px;
+    position: relative;
+  }
+  .memo--gabarit [data-zone]::after {
+    content: attr(data-zone);
+    position: absolute;
+    top: -10px;
+    right: -1px;
+    background: #e1000f;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 1px 6px;
+    border-radius: 3px;
+    white-space: nowrap;
+    z-index: 6;
+  }
+  @media (max-width: 900px) {
+    .memo--gabarit { width: 100%; min-height: 0; padding: 18px; }
+  }
+
+
+  /* Le gabarit adopte la typographie de l'impression, pour un cadre fidèle */
+  .memo--gabarit { font-size: 10pt; }
+  .memo--gabarit h1 { font-size: 19pt; }
+  .memo--gabarit .memo__chapo { font-size: 9pt; margin-bottom: 14px; }
+  .memo--gabarit h2 { font-size: 8pt; margin: 16px 0 8px; }
+  .memo--gabarit .memo__regle { padding: 10px 14px; margin-bottom: 16px; }
+  .memo--gabarit .memo__regle p { font-size: 9pt; }
+  .memo--gabarit .memo__grille3 { gap: 8px; }
+  .memo--gabarit .memo__etape { padding: 10px 11px; }
+  .memo--gabarit .memo__etape span { width: 20px; height: 20px; font-size: 8pt; margin-bottom: 5px; }
+  .memo--gabarit .memo__etape strong { font-size: 9pt; }
+  .memo--gabarit .memo__etape p,
+  .memo--gabarit .memo__liste li,
+  .memo--gabarit .memo__encart p,
+  .memo--gabarit .memo__texte { font-size: 8.2pt; line-height: 1.4; }
+  .memo--gabarit .memo__niveau { font-size: 8.2pt; padding: 6px 10px; }
+  .memo--gabarit .memo__contacts dl { font-size: 8.2pt; }
+  .memo--gabarit .memo__qr img { width: 74px; height: 74px; }
+  .memo--gabarit .memo__pied { font-size: 6.6pt; margin-top: 14px; }
+
   @page {
     size: A4;
     margin: 13mm 13mm 11mm;
@@ -292,6 +345,8 @@
     .memo__contacts dl { font-size: 8.2pt; }
     .memo__qr img { width: 74px; height: 74px; }
     .memo__pied { font-size: 6.6pt; margin-top: 14px; }
+    .memo--gabarit [data-zone] { outline: none !important; }
+    .memo--gabarit [data-zone]::after { display: none !important; }
     a { color: inherit; text-decoration: none; }
   }
 </style>
@@ -321,16 +376,22 @@
 <div class="memo-bandeau no-print">
   <div class="memo-bandeau__inner">
     <span><strong>Fiche-mémo</strong> — à distribuer en fin de réunion parents.</span>
-    <button class="btn btn--petit" type="button" id="imprimer" style="--btn-bg:#fff;--btn-fg:var(--bleu);">
-      Imprimer / enregistrer en PDF
-    </button>
+    <span style="display:flex;gap:10px;flex-wrap:wrap;">
+      <button class="btn btn--petit btn--fantome" type="button" id="gabarit" aria-pressed="false"
+              style="--btn-fg:#fff;border-color:rgb(255 255 255 / 34%);">
+        Voir les zones
+      </button>
+      <button class="btn btn--petit" type="button" id="imprimer" style="--btn-bg:#fff;--btn-fg:var(--bleu);">
+        Imprimer / enregistrer en PDF
+      </button>
+    </span>
   </div>
 </div>
 
 <main class="memo-fond">
   <article class="memo" id="memo">
 
-    <div class="memo__entete">
+    <div class="memo__entete" data-zone="En-tête">
       <span class="memo__marque">
         <img src="assets/img/marque.svg" alt="">
         Programme pHARe
@@ -338,13 +399,13 @@
       <span class="memo__date">Fiche-mémo · décembre 2026</span>
     </div>
 
-    <h1>Recueillir la preuve d’un cyberharcèlement</h1>
-    <p class="memo__chapo">
+    <h1 data-zone="Titre">Recueillir la preuve d’un cyberharcèlement</h1>
+    <p class="memo__chapo" data-zone="Chapeau">
       Ce qu’il faut faire dans les dix minutes qui suivent — et ce qu’il ne faut surtout pas faire.
       Une page à garder, à afficher à la vie scolaire, à remettre aux parents.
     </p>
 
-    <div class="memo__regle">
+    <div class="memo__regle" data-zone="Règle d’or">
       <div>
         <strong>La règle d’or</strong>
         <p>Ne jamais supprimer, ne jamais bloquer avant d’avoir archivé. Effacer un message détruit la preuve et empêche toute action disciplinaire ou pénale.</p>
@@ -352,7 +413,7 @@
     </div>
 
     <h2>1. Les trois réflexes, dans cet ordre</h2>
-    <div class="memo__grille3">
+    <div class="memo__grille3" data-zone="Les trois réflexes">
       <div class="memo__etape">
         <span>1</span>
         <strong>Ne pas répondre</strong>
@@ -371,7 +432,7 @@
     </div>
 
     <h2>2. Une capture valide montre toujours</h2>
-    <ul class="memo__liste">
+    <ul class="memo__liste" data-zone="Critères d’une capture valide">
       <li><b>La date et l’heure exactes</b> — visibles sans avoir à les recopier.</li>
       <li><b>L’identifiant exact</b> — le pseudo complet ou l’URL du profil (@nom_utilisateur).</li>
       <li><b>Le contexte entier</b> — ne jamais couper une phrase au milieu, ni recadrer l’échange.</li>
@@ -379,7 +440,7 @@
     </ul>
 
     <h2>3. Si la capture est risquée</h2>
-    <div class="memo__encart">
+    <div class="memo__encart" data-zone="Capture risquée">
       <p><b>Message éphémère, contenu qui disparaît dès qu’on le capture, ou vous n’êtes pas à l’aise avec la technique&nbsp;?</b></p>
       <p>
         Faites photographier l’écran avec le téléphone d’un ami ou d’un parent — la preuve est figée
@@ -389,14 +450,14 @@
     </div>
 
     <h2>4. Où archiver</h2>
-    <p style="font-size:.9rem;line-height:1.5;margin:0;">
+    <p class="memo__texte" data-zone="Archivage" style="font-size:.9rem;line-height:1.5;margin:0;">
       L’application <b>3018</b> (gratuite) contient un coffre-fort numérique : les captures y sont
       horodatées et conservées même si l’auteur supprime son compte ou ses messages. C’est ce
       coffre-fort qui fait la différence entre « un message » et « une preuve ».
     </p>
 
     <h2>5. La chaîne d’action</h2>
-    <div class="memo__chaine">
+    <div class="memo__chaine" data-zone="Chaîne d’action">
       <div class="memo__niveau">
         <b>Niveau 1 — l’élève</b>
         <span>Détecte, capture, alerte un adulte de confiance ou un élève ambassadeur.</span>
@@ -412,7 +473,7 @@
     </div>
 
     <h2>6. Qui contacter</h2>
-    <div class="memo__contacts">
+    <div class="memo__contacts" data-zone="Contacts et QR">
       <dl>
         <dt>3018</dt>
         <dd>7j/7, 9 h – 23 h · gratuit et anonyme · 3018.fr</dd>
@@ -429,7 +490,7 @@
       </div>
     </div>
 
-    <p class="memo__pied">
+    <p class="memo__pied" data-zone="Mentions légales">
       Fiche-mémo éditée dans le cadre du programme pHARe — décembre 2026. Document de sensibilisation :
       il ne constitue pas un avis juridique. En cas de situation réelle, le 3018 reste le premier réflexe.
       Version en ligne et sources : all-inclusives.github.io/cyber-violences
@@ -452,9 +513,29 @@
 
 <script src="assets/js/app.js"></script>
 <script>
-  document.getElementById("imprimer").addEventListener("click", function () {
-    window.print();
-  });
+  (function () {
+    var memo = document.getElementById("memo");
+    var bouton = document.getElementById("gabarit");
+
+    function appliquer(actif) {
+      memo.classList.toggle("memo--gabarit", actif);
+      bouton.setAttribute("aria-pressed", actif ? "true" : "false");
+      bouton.textContent = actif ? "Masquer les zones" : "Voir les zones";
+      if (actif) {
+        memo.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    if (/[?&]gabarit=1/.test(window.location.search)) appliquer(true);
+
+    bouton.addEventListener("click", function () {
+      appliquer(!memo.classList.contains("memo--gabarit"));
+    });
+
+    document.getElementById("imprimer").addEventListener("click", function () {
+      window.print();
+    });
+  })();
 </script>
 </body>
 </html>

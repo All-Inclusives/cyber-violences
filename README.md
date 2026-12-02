@@ -5,7 +5,7 @@ construit autour de deux objets :
 
 1. **un diaporama de 17 écrans**, projectable en salle (navigation clavier, plein écran,
    sommaire, impression) ;
-2. **un dictionnaire de 44 mots**, qui s’ouvre sur un nuage de mots cliquable en trois
+2. **un dictionnaire de 49 mots**, qui s’ouvre sur un nuage de mots cliquable en trois
    couleurs — rouge pour le cyberharcèlement, bleu pour les pratiques numériques, violet
    pour les usages et plateformes — avec une recherche classique et des fiches détaillées.
 
@@ -23,7 +23,7 @@ Marianne).
 .
 ├── index.html            Accueil : le constat, la thèse, les deux portes d’entrée
 ├── presentation.html     Diaporama (17 écrans)
-├── dictionnaire.html     Nuage de mots + recherche + liste des 44 fiches
+├── dictionnaire.html     Nuage de mots + recherche + liste des 49 fiches
 ├── fiche.html            Gabarit d’une fiche, alimenté par ?t=<identifiant>
 ├── ressources.html       Contacts, cadre légal, sources des chiffres
 ├── memo.html             Fiche-mémo A4 imprimable (recueil de la preuve)
@@ -39,7 +39,7 @@ Marianne).
 │   └── img/              Marque, QR code et affiches
 ├── data/
 │   ├── slides.json       Contenu des 17 écrans
-│   └── dictionnaire.json Contenu des 44 fiches
+│   └── dictionnaire.json Contenu des 49 fiches
 ├── CORRECTIONS.md        Journal des corrections factuelles et juridiques, avec sources
 └── README.md
 ```
@@ -80,7 +80,7 @@ Dans `data/dictionnaire.json` :
   `conseils`.
 
 Pour ajouter une fiche : dupliquez un bloc, donnez-lui un `id` unique (sans accent ni
-espace) et mettez à jour les compteurs affichés dans `dictionnaire.html` (44, 20, 15, 9).
+espace) et mettez à jour les compteurs affichés dans `dictionnaire.html` (49, 20, 20, 9).
 
 ### Un écran du diaporama
 

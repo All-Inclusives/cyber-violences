@@ -17,6 +17,26 @@
   var donnees = [];
   var categorie = "tout";
   var requete = "";
+  var VEDETTE = null; // mot mis en avant au centre du nuage, tiré au hasard à chaque visite
+
+  function choisirVedette() {
+    var dernier = null;
+    try {
+      dernier = window.sessionStorage.getItem("dico-vedette");
+    } catch (e) {
+      /* navigation privée : on tire au hasard sans mémoire */
+    }
+    var candidats = donnees.filter(function (e) {
+      return e.id !== dernier;
+    });
+    if (!candidats.length) candidats = donnees;
+    VEDETTE = candidats[Math.floor(Math.random() * candidats.length)].id;
+    try {
+      window.sessionStorage.setItem("dico-vedette", VEDETTE);
+    } catch (e) {
+      /* sans stockage, pas grave */
+    }
+  }
 
   // Termes mis en avant dans le nuage (poids visuel).
   var IMPORTANTS = {
@@ -94,6 +114,8 @@
     var maxi = Math.max(28, Math.min(largeur / 20, hauteur / 11));
 
     var mots = donnees.slice().sort(function (a, b) {
+      if (a.id === VEDETTE) return -1;
+      if (b.id === VEDETTE) return 1;
       var pa = (IMPORTANTS[a.id] ? 1.3 : 1) / Math.max(a.mot.length, 4);
       var pb = (IMPORTANTS[b.id] ? 1.3 : 1) / Math.max(b.mot.length, 4);
       return pb - pa;
@@ -106,9 +128,11 @@
       var ratio = 1 - (entree.mot.length - 3) / Math.max(plusLong - 3, 1);
       var base = mini + (maxi - mini) * Math.pow(Math.max(ratio, 0), 0.8);
       if (IMPORTANTS[entree.id]) base *= 1.12;
+      if (entree.id === VEDETTE) base *= 1.45;
 
       var el = document.createElement("a");
-      el.className = "nuage__mot";
+      el.className =
+        "nuage__mot" + (entree.id === VEDETTE ? " nuage__mot--vedette" : "");
       el.href = "fiche.html?t=" + encodeURIComponent(entree.id);
       el.textContent = entree.mot;
       el.setAttribute("data-cat", entree.categorie);
@@ -383,6 +407,22 @@
     .then(function (r) { return r.json(); })
     .then(function (json) {
       donnees = json.entrees;
+
+      // Compteurs des filtres, calculés depuis les données
+      var totaux = { tout: donnees.length };
+      donnees.forEach(function (e) {
+        totaux[e.categorie] = (totaux[e.categorie] || 0) + 1;
+      });
+      Array.prototype.forEach.call(
+        document.querySelectorAll("[data-compte]"),
+        function (el) {
+          var cle = el.getAttribute("data-compte");
+          if (totaux[cle] != null) el.textContent = totaux[cle];
+        }
+      );
+
+      choisirVedette();
+
       var params = new URLSearchParams(window.location.search);
       var q = params.get("q");
       if (q && champ) {

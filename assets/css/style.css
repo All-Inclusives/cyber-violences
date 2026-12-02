@@ -3869,3 +3869,11 @@ body.mode-presentation .deck__scene {
   --btn-fg: var(--bleu);
   flex-shrink: 0;
 }
+
+
+/* Mot mis en avant au centre du nuage, tiré au hasard à chaque visite */
+.nuage__mot--vedette {
+  text-decoration: underline;
+  text-decoration-thickness: 0.07em;
+  text-underline-offset: 0.13em;
+}
