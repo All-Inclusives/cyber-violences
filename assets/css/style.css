@@ -1692,6 +1692,16 @@ svg {
   padding: 2cqw;
   border-radius: 2.4cqw;
   box-shadow: 0 2cqw 5cqw rgb(22 22 22 / 12%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2cqw;
+}
+.qr__url {
+  font-size: 1.45cqw;
+  font-weight: 600;
+  color: var(--gris);
+  letter-spacing: 0.01em;
 }
 .qr img {
   width: 20cqw;
@@ -2944,4 +2954,105 @@ body.mode-presentation .deck__scene {
   }
 }
 
+
+
+/* --- Affiches à imprimer -------------------------------------------------- */
+.affiche {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--bord);
+  border-radius: var(--r-m);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease),
+    border-color 0.22s;
+  height: 100%;
+}
+.affiche:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ombre-2);
+  border-color: var(--bord-fort);
+}
+.affiche__vignette {
+  display: block;
+  background: var(--papier-2);
+  border-bottom: 1px solid var(--bord);
+  overflow: hidden;
+  aspect-ratio: 0.87;
+}
+.affiche__vignette img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+}
+.affiche__corps {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.affiche__titre {
+  font-weight: 700;
+  font-size: 0.96rem;
+  line-height: 1.25;
+  color: var(--encre);
+}
+.affiche__detail {
+  font-size: 0.8rem;
+  color: var(--gris);
+}
+.affiche__dl {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--bleu);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.affiche:hover .affiche__dl svg {
+  transform: translateY(2px);
+}
+.affiche__dl svg {
+  transition: transform 0.2s var(--ease);
+}
+
+.partage-carte {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+  padding: clamp(22px, 3vw, 34px);
+  background: #fff;
+  border: 1px solid var(--bord);
+  border-radius: var(--r-l);
+  box-shadow: var(--ombre-1);
+}
+.partage-carte img {
+  width: 132px;
+  height: 132px;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+.partage-carte__texte {
+  flex: 1 1 280px;
+}
+.partage-carte__texte h3 {
+  margin-bottom: 8px;
+}
+.partage-carte__texte p {
+  font-size: 0.92rem;
+  color: var(--gris);
+  max-width: 52ch;
+}
+.partage-carte__url {
+  display: inline-block;
+  margin-top: 12px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
 

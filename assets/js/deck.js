@@ -385,7 +385,9 @@
         "</div>" +
         '<div class="qr"><img src="' +
         s.qr +
-        '" alt="QR code vers le dossier de téléchargement" width="900" height="900"></div>'
+        '" alt="QR code vers le site : all-inclusives.github.io/cyber-violences" width="984" height="984">' +
+        '<span class="qr__url">all-inclusives.github.io/cyber-violences</span>' +
+        "</div>"
       );
     },
   };

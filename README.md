@@ -12,8 +12,8 @@ construit autour de deux objets :
 **En ligne :** <https://all-inclusives.github.io/cyber-violences/>
 
 Le site est **statique** : pas de serveur, pas de base de données, pas de cookie, pas de
-traceur, aucun appel réseau externe. Poids total : **environ 0,6 Mo**, dont 330 Ko de
-police Marianne.
+traceur, aucun appel réseau externe. Poids total : **environ 2 Mo** (dont 1,5 Mo d’affiches et 330 Ko de police
+Marianne).
 
 ---
 
@@ -35,7 +35,7 @@ police Marianne.
 │   ├── js/dico.js        Nuage de mots, recherche, filtres
 │   ├── js/fiche.js       Rendu d’une fiche
 │   ├── fonts/            Marianne (Regular, Italic, Medium, Bold, ExtraBold)
-│   └── img/              Marque et QR code
+│   └── img/              Marque, QR code et affiches
 ├── data/
 │   ├── slides.json       Contenu des 17 écrans
 │   └── dictionnaire.json Contenu des 44 fiches
@@ -87,11 +87,16 @@ Dans `data/slides.json`, chaque écran a un `type` qui détermine sa mise en pag
 `cover`, `cards2`, `cards3`, `statement`, `compare`, `split`, `steps`, `capture`,
 `levels`, `toolbox`, `bilan`, `final`.
 
-### Le QR code
+### Les affiches et le QR code
 
-`assets/img/qr-dossier.png` est le QR code d’origine, celui du diaporama PowerPoint.
-Remplacez ce fichier par un QR pointant vers l’adresse du site si vous préférez que le
-public arrive directement ici.
+`assets/img/affiches/` contient les trois affiches du programme, converties en PNG haute
+résolution (elles étaient des objets vectoriels dans le PowerPoint) et proposées au
+téléchargement sur la page Ressources.
+
+`assets/img/qr-site.png` — et sa version vectorielle `qr-site.svg` — est le QR code qui
+pointe vers <https://all-inclusives.github.io/cyber-violences/>. Il est utilisé sur le
+dernier écran du diaporama et sur la page Ressources. Si l’adresse change, régénérez-le et
+remplacez les deux fichiers :
 
 ---
 
