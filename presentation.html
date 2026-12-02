@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le diaporama — Cyberviolences</title>
+<meta name="description" content="17 écrans pour animer une réunion parents ou une formation d'équipe : le cadre pHARe, le 3018, la preuve, la chaîne d'action, le bilan australien et les contournements.">
+<meta name="theme-color" content="#000091">
+<script>document.documentElement.className += " js";</script>
+<link rel="icon" href="assets/img/marque.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Marianne-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/fonts/Marianne-ExtraBold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="saut-contenu" href="#scene">Aller au diaporama</a>
+
+<header class="entete">
+  <div class="entete__inner">
+    <a class="marque" href="index.html">
+      <img class="marque__logo" src="assets/img/marque.svg" alt="" width="38" height="38">
+      <span class="marque__texte">
+        <span class="marque__nom">Cyberviolences</span>
+        <span class="marque__sous">Comprendre · Dialoguer · Agir</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav-principal" aria-label="Navigation principale">
+      <a class="nav__lien" href="index.html">Accueil</a>
+      <a class="nav__lien" href="presentation.html" aria-current="page">Le diaporama</a>
+      <a class="nav__lien" href="dictionnaire.html">Le dictionnaire</a>
+      <a class="nav__lien" href="ressources.html">Ressources</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-principal"><span></span></button>
+  </div>
+</header>
+
+<main class="deck">
+  <div class="deck__barre">
+    <span class="deck__compteur"><span id="cur">1</span>&nbsp;/&nbsp;17</span>
+    <span class="deck__chapitre" id="chap">Le cadre et les acteurs</span>
+    <div class="deck__jauge" aria-hidden="true"><span id="jauge"></span></div>
+    <div class="deck__outils">
+      <button class="deck__btn" type="button" id="btn-prev" aria-label="Écran précédent" disabled>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H4M7.5 4l-4 4 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="deck__btn" type="button" id="btn-next" aria-label="Écran suivant">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="deck__btn" type="button" id="btn-vue" aria-label="Voir le sommaire (touche O)" title="Sommaire (O)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.6"/><rect x="9" y="2" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.6"/><rect x="2" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.6"/><rect x="9" y="9" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <button class="deck__btn" type="button" id="btn-plein" aria-label="Passer en plein écran (touche F)" title="Plein écran (F)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 2H2v4M10 2h4v4M14 10v4h-4M2 10v4h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="deck__scene" id="scene" role="region" aria-label="Diaporama" aria-live="polite"></div>
+
+  <p class="deck__legende">
+    <kbd>←</kbd> <kbd>→</kbd> pour naviguer · <kbd>F</kbd> plein écran · <kbd>O</kbd> sommaire ·
+    l’URL de l’écran est mémorisée
+  </p>
+</main>
+
+<div class="deck__vue" id="vue" role="dialog" aria-modal="true" aria-label="Sommaire du diaporama">
+  <h2>
+    Sommaire
+    <button class="deck__btn" type="button" id="vue-fermer" aria-label="Fermer le sommaire" style="margin-left:auto;">
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+    </button>
+  </h2>
+  <div class="deck__vue-grille" id="vue-grille"></div>
+</div>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/deck.js"></script>
+<script>
+  (function () {
+    var f = document.getElementById("vue-fermer");
+    if (f) f.addEventListener("click", function () {
+      document.getElementById("vue").classList.remove("est-ouvert");
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le dictionnaire du cyberharcèlement — Cyberviolences</title>
+<meta name="description" content="44 mots pour nommer le cyberharcèlement, les pratiques numériques et les plateformes. Définition, exemple réel, conseil parents et réflexe ado, sans jargon.">
+<meta name="theme-color" content="#000091">
+<script>document.documentElement.className += " js";</script>
+<link rel="icon" href="assets/img/marque.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Marianne-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/fonts/Marianne-ExtraBold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="saut-contenu" href="#nuage-bloc">Aller au nuage de mots</a>
+
+<header class="entete">
+  <div class="entete__inner">
+    <a class="marque" href="index.html">
+      <img class="marque__logo" src="assets/img/marque.svg" alt="" width="38" height="38">
+      <span class="marque__texte">
+        <span class="marque__nom">Cyberviolences</span>
+        <span class="marque__sous">Comprendre · Dialoguer · Agir</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav-principal" aria-label="Navigation principale">
+      <a class="nav__lien" href="index.html">Accueil</a>
+      <a class="nav__lien" href="presentation.html">Le diaporama</a>
+      <a class="nav__lien" href="dictionnaire.html" aria-current="page">Le dictionnaire</a>
+      <a class="nav__lien" href="ressources.html">Ressources</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-principal"><span></span></button>
+  </div>
+</header>
+
+<main id="nuage-bloc">
+
+  <section class="dico-heros">
+    <div class="enveloppe">
+      <p class="surtitre">44 mots, zéro jargon</p>
+      <h1>Le dictionnaire du cyberharcèlement</h1>
+      <p>
+        Les adolescents ont leurs mots, les adultes ont les leurs — et c’est souvent là que
+        la conversation s’arrête. Cliquez sur un terme du nuage, ou cherchez-le&nbsp;: chaque
+        fiche donne la définition, un exemple réel, un conseil pour les parents et un réflexe
+        pour les adolescents.
+      </p>
+
+      <div class="dico-outils">
+        <div class="champ">
+          <svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6.2" stroke="currentColor" stroke-width="1.9"/><path d="M13.6 13.6L17.5 17.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          <label class="sr-only" for="recherche">Rechercher un mot dans le dictionnaire</label>
+          <input type="search" id="recherche" placeholder="Chercher un mot, une expression, un anglicisme…" autocomplete="off" spellcheck="false">
+          <button class="champ__effacer" type="button" id="effacer" aria-label="Effacer la recherche">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="filtres" role="group" aria-label="Filtrer par catégorie">
+          <button class="filtre" type="button" data-cat="tout" aria-pressed="true">
+            <span class="filtre__pastille" style="--c:#161616;"></span> Tout <span class="filtre__n">44</span>
+          </button>
+          <button class="filtre" type="button" data-cat="harcelement" aria-pressed="false">
+            <span class="filtre__pastille" style="--c:#b3141c;"></span> Cyberharcèlement <span class="filtre__n">20</span>
+          </button>
+          <button class="filtre" type="button" data-cat="pratique" aria-pressed="false">
+            <span class="filtre__pastille" style="--c:#000091;"></span> Pratiques numériques <span class="filtre__n">15</span>
+          </button>
+          <button class="filtre" type="button" data-cat="plateforme" aria-pressed="false">
+            <span class="filtre__pastille" style="--c:#63419b;"></span> Usages &amp; plateformes <span class="filtre__n">9</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--serre">
+    <div class="enveloppe">
+      <div class="nuage-cadre">
+        <div class="nuage" id="nuage" role="group" aria-label="Nuage de mots du dictionnaire"></div>
+      </div>
+
+      <div class="nuage-legende">
+        <span><i style="background:#b3141c;"></i> Termes du cyberharcèlement</span>
+        <span><i style="background:#000091;"></i> Pratiques numériques</span>
+        <span><i style="background:#63419b;"></i> Usages &amp; plateformes</span>
+        <span style="margin-left:auto;opacity:.8;">La taille du mot dépend de sa longueur, pour rester lisible.</span>
+      </div>
+
+      <noscript>
+        <p style="margin-top:20px;padding:16px;background:#fdf3d4;border-radius:10px;">
+          Le nuage interactif nécessite JavaScript. La liste complète des fiches reste
+          accessible ci-dessous si votre navigateur l’autorise, ou depuis le diaporama.
+        </p>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="section section--serre section--papier">
+    <div class="enveloppe">
+      <div class="resultats-entete">
+        <h2 id="titre-resultats">Tous les mots</h2>
+        <p id="nb-resultats">44 fiches au total</p>
+      </div>
+
+      <div class="liste-dico" id="liste-dico"></div>
+
+      <div class="vide" id="vide" hidden>
+        <strong>Aucun mot ne correspond</strong>
+        Essayez un terme plus large (« snap », « photo », « compte ») ou retirez le filtre.
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--serre">
+    <div class="enveloppe">
+      <div class="bandeau revele">
+        <div>
+          <p class="bandeau__titre">Un mot vous inquiète, ou votre enfant en utilise un que vous ne comprenez pas&nbsp;?</p>
+          <p class="bandeau__texte">
+            Le 3018 répond aux parents comme aux jeunes, gratuitement et anonymement, 7j/7
+            de 9&nbsp;h à 23&nbsp;h.
+          </p>
+        </div>
+        <div class="bandeau__actions">
+          <a class="btn" style="--btn-bg:#fff;--btn-fg:var(--bleu);" href="tel:3018">Appeler le 3018</a>
+          <a class="btn btn--fantome" href="ressources.html">Voir les ressources</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="infobulle" id="infobulle" role="status" aria-live="polite"></div>
+
+<footer class="pied">
+  <div class="enveloppe">
+    <div class="pied__grille">
+      <div>
+        <h3>Cyberviolences</h3>
+        <p style="max-width:42ch;color:#b9b9d0;">
+          Support de sensibilisation du programme pHARe, à destination des parents d’élèves
+          et des équipes éducatives.
+        </p>
+      </div>
+      <div>
+        <h3>Le site</h3>
+        <ul>
+          <li><a href="presentation.html">Le diaporama (17 écrans)</a></li>
+          <li><a href="dictionnaire.html">Le dictionnaire (44 mots)</a></li>
+          <li><a href="ressources.html">Ressources et contacts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Urgence et signalement</h3>
+        <ul>
+          <li><a href="tel:3018">3018 — harcèlement</a></li>
+          <li><a href="https://www.internet-signalement.gouv.fr" rel="noopener">Pharos — contenus illicites</a></li>
+          <li><a href="https://cybermalveillance.gouv.fr" rel="noopener">Cybermalveillance.gouv.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pied__bas">
+      <p style="margin:0;">© <span data-annee>2026</span> — Programme pHARe. Typographie Marianne (État français).</p>
+      <div class="pied__fin">
+        <span>Chiffres et sources&nbsp;: <a href="ressources.html">page Ressources</a></span>
+        <span>Mise à jour&nbsp;: décembre 2026</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/dico.js"></script>
+</body>
+</html>

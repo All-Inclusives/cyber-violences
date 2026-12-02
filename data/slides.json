@@ -1,0 +1,511 @@
+{
+ "meta": {
+  "titre": "Programme pHARe : ensemble contre les cyberviolences",
+  "sousTitre": "Diaporama de présentation — 17 écrans",
+  "version": "décembre 2026",
+  "chapitres": [
+   {
+    "id": "cadre",
+    "titre": "Le cadre et les acteurs",
+    "slides": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "appuis",
+    "titre": "Les appuis institutionnels",
+    "slides": [
+     4,
+     5
+    ]
+   },
+   {
+    "id": "cache",
+    "titre": "Ce qui se cache derrière l'écran",
+    "slides": [
+     6,
+     7
+    ]
+   },
+   {
+    "id": "preuve",
+    "titre": "Prouver, alerter, agir",
+    "slides": [
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "id": "australie",
+    "titre": "Bilan australien : un an après",
+    "slides": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "id": "suite",
+    "titre": "Ressources",
+    "slides": [
+     17
+    ]
+   }
+  ]
+ },
+ "slides": [
+  {
+   "n": 1,
+   "type": "cover",
+   "chapitre": "cadre",
+   "eyebrow": "Programme pHARe",
+   "titre": "Ensemble contre les cyberviolences",
+   "sousTitre": "Outils, prévention et action partagée au collège.",
+   "mentions": [
+    "Élèves ambassadeurs",
+    "Équipe pHARe",
+    "Parents"
+   ]
+  },
+  {
+   "n": 2,
+   "type": "cards3",
+   "chapitre": "cadre",
+   "titre": "La force de l’action par les pairs",
+   "cards": [
+    {
+     "tag": "01",
+     "titre": "Les élèves ambassadeurs",
+     "texte": "Détecter, écouter et accompagner."
+    },
+    {
+     "tag": "02",
+     "titre": "Une alliance indispensable",
+     "texte": "L’urgence d’outiller concrètement nos équipes face aux réalités numériques.",
+     "centre": true
+    },
+    {
+     "tag": "03",
+     "titre": "Les coordonnateurs pHARe et adultes",
+     "texte": "Protéger, centraliser et escalader."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "type": "cards2",
+   "chapitre": "cadre",
+   "titre": "Les piliers institutionnels",
+   "cards": [
+    {
+     "tag": "Urgence",
+     "titre": "L’accompagnement",
+     "surtitre": "Le 3018",
+     "texte": "Signalement, soutien psychologique et juridique. Sécurisation des preuves."
+    },
+    {
+     "tag": "Droits",
+     "titre": "L’éducation",
+     "surtitre": "La CNIL",
+     "texte": "Maîtrise de l’e-réputation, protection des données personnelles, cadre légal de retrait."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "type": "statement",
+   "chapitre": "appuis",
+   "titre": "Le 3018 et le coffre-fort numérique",
+   "accroche": "Numéro national d’urgence : gratuit, anonyme, 7j/7 de 9 h à 23 h.",
+   "etiquettes": [
+    "Le transfert",
+    "La vulnérabilité",
+    "La protection probatoire"
+   ],
+   "texte": "L’application 3018 permet de stocker les captures d’écran de manière sécurisée et infalsifiable, transformant un simple message en preuve juridique irréfutable."
+  },
+  {
+   "n": 5,
+   "type": "cards2",
+   "chapitre": "appuis",
+   "titre": "La CNIL : éduquer et maîtriser son empreinte",
+   "cards": [
+    {
+     "tag": "Éduquer",
+     "titre": "Sensibilisation",
+     "texte": "Kits de sensibilisation ludo-pédagogiques pour aborder l’e-réputation."
+    },
+    {
+     "tag": "Agir",
+     "titre": "Action légale",
+     "texte": "Actionner les retraits de contenus rapides via les réglementations (loi SREN, DSA)."
+    }
+   ],
+   "punchline": "Reprendre le contrôle sur ses données personnelles n’est pas une option, c’est un droit."
+  },
+  {
+   "n": 6,
+   "type": "compare",
+   "chapitre": "cache",
+   "titre": "L’angle mort : le piège du « double écran »",
+   "gauche": {
+    "titre": "Face visible",
+    "surtitre": "L’illusion",
+    "texte": "Vu de l’extérieur : application studieuse ou anodine."
+   },
+   "droite": {
+    "titre": "Face cachée",
+    "surtitre": "Le cloaking",
+    "texte": "La réalité : messagerie cachée ou contournement des filtres."
+   },
+   "legende": "Le cloaking — l’utilisation d’applications déguisées pour déjouer la vigilance parentale."
+  },
+  {
+   "n": 7,
+   "type": "split",
+   "chapitre": "cache",
+   "titre": "La technologie ne remplace pas le dialogue",
+   "gauche": {
+    "titre": "Les failles techniques",
+    "liste": [
+     "Utilisation de VPN pour sauter les filtres.",
+     "Modification de l’horloge système (contournement des plages horaires).",
+     "Enregistrement d’écran furtif (vol de code de déverrouillage)."
+    ]
+   },
+   "droite": {
+    "titre": "L’ultime défense",
+    "texte": "La co-éducation et le dialogue."
+   },
+   "punchline": "Règle d’or : aucun outil technique n’est infaillible. La véritable sécurité réside dans la co-éducation et le dialogue."
+  },
+  {
+   "n": 8,
+   "type": "steps",
+   "chapitre": "preuve",
+   "titre": "Le guide pratique : la règle d’or de la preuve",
+   "alerte": "La règle absolue : ne JAMAIS supprimer, toujours archiver avant de bloquer — sous peine de perdre définitivement les preuves.",
+   "etapes": [
+    {
+     "n": "1",
+     "titre": "Capturer",
+     "texte": "Figer la preuve immédiatement."
+    },
+    {
+     "n": "2",
+     "titre": "Archiver",
+     "texte": "Sécuriser dans le coffre-fort du 3018."
+    },
+    {
+     "n": "3",
+     "titre": "Bloquer / supprimer",
+     "texte": "Uniquement après les étapes 1 et 2."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "type": "capture",
+   "chapitre": "preuve",
+   "titre": "Anatomie d’une capture d’écran valide",
+   "points": [
+    {
+     "n": "1",
+     "titre": "La date et l’heure",
+     "texte": "La date et l’heure exactes doivent être visibles."
+    },
+    {
+     "n": "2",
+     "titre": "L’identifiant",
+     "texte": "Le pseudo exact ou l’identifiant du profil (URL si possible, ex. : @nom_utilisateur)."
+    },
+    {
+     "n": "3",
+     "titre": "Le contexte",
+     "texte": "Le contexte complet. Ne jamais tronquer ou couper les phrases au milieu pour conserver le sens global."
+    }
+   ],
+   "astuce": "Pour les longs fils de discussion, privilégier un enregistrement vidéo de l’écran (scroll fluide) plutôt que de multiples captures.",
+   "apercu": {
+    "titre": "Contact",
+    "messages": [
+     "Salut, tu vas bien ?",
+     "Oui ça va, et toi ?",
+     "Super, on se voit tout à l’heure ?"
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "type": "levels",
+   "chapitre": "preuve",
+   "titre": "La chaîne d’action : sécuriser et alerter",
+   "niveaux": [
+    {
+     "niveau": "Niveau 1",
+     "titre": "L’élève — détection",
+     "texte": "Utilisation de l’application mobile 3018 et de son coffre-fort numérique."
+    },
+    {
+     "niveau": "Niveau 2",
+     "titre": "Le coordonnateur pHARe — centralisation",
+     "texte": "Consignation dans une main courante (dossier confidentiel) pour objectiver la répétitivité des faits, critère légal du harcèlement."
+    },
+    {
+     "niveau": "Niveau 3",
+     "titre": "Les recours — mobilisation",
+     "texte": "Activation de la cellule pHARe, saisine du 3018 (appui juridique) et signalement sur la plateforme Pharos pour les contenus illicites graves."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "type": "toolbox",
+   "chapitre": "preuve",
+   "titre": "Votre boîte à outils : synthèse et ressources",
+   "outils": [
+    {
+     "label": "Numéro d’urgence",
+     "valeur": "3018",
+     "detail": "Gratuit, anonyme, 7j/7 de 9 h à 23 h."
+    },
+    {
+     "label": "Signalement internet",
+     "valeur": "internet-signalement.gouv.fr",
+     "detail": "Plateforme Pharos."
+    },
+    {
+     "label": "Fiche-mémo",
+     "valeur": "Le guide du recueil de la preuve",
+     "detail": "À distribuer aujourd’hui."
+    }
+   ],
+   "punchline": "Les outils sont à notre disposition. Notre meilleure arme reste notre alliance : élèves et adultes, ensemble pour un espace numérique serein."
+  },
+  {
+   "n": 12,
+   "type": "bilan",
+   "chapitre": "australie",
+   "eyebrow": "Pour les parents",
+   "titre": "Australie : l’interdiction contournée",
+   "intro": "Loi en vigueur depuis le 10 décembre 2025 : 4,7 millions de comptes désactivés, supprimés ou restreints au 16 janvier 2026. Un an plus tard, aucune baisse des signalements de harcèlement n’est observée.",
+   "chiffre": "85 %",
+   "chiffreLabel": "des 12-17 ans suivis utilisaient encore une plateforme visée, trois mois après",
+   "items": [
+    {
+     "n": "1",
+     "titre": "Un contournement massif",
+     "texte": "Plus de 85 % des 408 adolescents de 12 à 17 ans suivis par l’université de Newcastle utilisaient encore au moins une plateforme visée, le plus souvent avec leur propre compte.",
+     "tag": "BMJ, juin 2026"
+    },
+    {
+     "n": "2",
+     "titre": "Les vrais vecteurs",
+     "texte": "Compte d’un parent (10,9 %), fausse déclaration d’âge ou pièce d’identité d’autrui (12 %), nouveau compte (8,5 %) : le VPN n’arrive qu’en quatrième position, à 7,4 %.",
+     "tag": "Le VPN loin derrière"
+    },
+    {
+     "n": "3",
+     "titre": "La vérification d’âge reste la faille",
+     "texte": "37 % des enfants ont vu leur âge enregistré à 16 ans ou plus, et pour plus de la moitié l’âge n’a jamais été demandé.",
+     "tag": "Contrôle défaillant"
+    },
+    {
+     "n": "4",
+     "titre": "L’effet pervers de la migration",
+     "texte": "L’usage quotidien des messageries progresse de 11,8 % et celui des jeux de 2,6 % : une partie des échanges s’est déplacée vers des espaces moins modérés.",
+     "tag": "Moins de modération"
+    },
+    {
+     "n": "5",
+     "titre": "L’interdiction pose un cadre",
+     "texte": "Elle donne aux parents un argument légitime pour dire « non ». La pédagogie ne remplace pas la règle : elle lui donne du sens.",
+     "tag": "Argument d’autorité"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "type": "bilan",
+   "chapitre": "australie",
+   "eyebrow": "Pour les parents",
+   "titre": "10 raisons d’utiliser un VPN",
+   "intro": "Ce que les adolescents invoquent pour installer un VPN — et ce qu’ils en font vraiment.",
+   "chiffre": "10",
+   "chiffreLabel": "raisons invoquées, regroupées en cinq familles",
+   "items": [
+    {
+     "n": "1–2",
+     "titre": "Blocages scolaires et géo-blocages",
+     "texte": "Usage n°1 : débloquer TikTok, Snapchat ou YouTube au lycée. Séries, mangas et sport géo-bloqués normalisent l’outil dès le collège.",
+     "tag": "Débloquer"
+    },
+    {
+     "n": "3–4",
+     "titre": "Contrôle parental et âge",
+     "texte": "Le VPN chiffre le trafic : box et logiciels basiques ne voient plus les sites visités. Passe-partout face aux vérifications d’âge.",
+     "tag": "Contourner"
+    },
+    {
+     "n": "5–6",
+     "titre": "Gaming et Wi-Fi publics",
+     "texte": "Serveurs étrangers (Fortnite, Roblox, Valorant) ou levée d’un ban IP. Protection du Wi-Fi public citée, mais VPN souvent activé par oubli.",
+     "tag": "Usages courants"
+    },
+    {
+     "n": "7–9",
+     "titre": "Vie privée, piratage, prix",
+     "texte": "Anonymat vanté par les youtubeurs sponsorisés, sites pirates bloqués (Arcom), abonnements moins chers « en Turquie » partagés sur TikTok.",
+     "tag": "Marketing et astuces"
+    },
+    {
+     "n": "10",
+     "titre": "Comptes « poubelles »",
+     "texte": "Minoritaire, mais le VPN donne un sentiment d’impunité qui favorise la désinhibition et le harcèlement sous anonymat.",
+     "tag": "Point de vigilance"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "type": "bilan",
+   "chapitre": "australie",
+   "eyebrow": "Pour tous",
+   "titre": "Non ! Pas des hackers de la CIA",
+   "intro": "Ils installent le premier VPN gratuit venu. Sources : MVPNalyzer (NDSS 2026, 281 applis Android) et CSIRO/Data61 (2016, 283 applis).",
+   "chiffre": "87 %",
+   "chiffreLabel": "des 281 applis VPN Android gratuites testées contactent des serveurs publicitaires ou de pistage",
+   "items": [
+    {
+     "n": "1",
+     "titre": "Le mythe de l’ado « hacker »",
+     "texte": "Personne ne « pirate » la loi : on installe la première application gratuite venue, sans lire ce qu’elle demande.",
+     "tag": "Pas Mr Robot"
+    },
+    {
+     "n": "2",
+     "titre": "« Si c’est gratuit, c’est toi le produit »",
+     "texte": "Revente de l’historique de navigation, publicités injectées, trafic relayé par des réseaux douteux.",
+     "tag": "Toi = le produit"
+    },
+    {
+     "n": "3",
+     "titre": "Des traceurs partout",
+     "texte": "246 des 281 applis testées (87,5 %) contactent des serveurs publicitaires ou de pistage ; 76 envoient l’identifiant publicitaire de l’appareil.",
+     "tag": "246 sur 281"
+    },
+    {
+     "n": "4",
+     "titre": "Fuites et données en clair",
+     "texte": "29 applis laissent fuiter du trafic hors du tunnel (dont 24 le DNS) et 61 (21,7 %) envoient des données non chiffrées.",
+     "tag": "29 fuites"
+    },
+    {
+     "n": "5",
+     "titre": "Déjà vrai en 2016",
+     "texte": "CSIRO : sur 283 applis VPN Android, 75 % intégraient des bibliothèques de pistage tierces et 38 % du malware ou du malvertising.",
+     "tag": "38 % à risque"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "type": "bilan",
+   "chapitre": "australie",
+   "eyebrow": "Pour les parents",
+   "titre": "10 applis de cloaking à connaître",
+   "intro": "Elles ressemblent à une calculatrice, un dossier ou une horloge… mais cachent photos, messages et comptes.",
+   "chiffre": "1–5",
+   "chiffreLabel": "sur 10 applis",
+   "items": [
+    {
+     "n": "1",
+     "titre": "Calculator Photo Vault",
+     "texte": "Variantes : Calculator+ et SpyCalc. Un code secret suivi de « = » ouvre un espace caché pour photos, vidéos et parfois des réseaux sociaux clonés.",
+     "tag": "Calculatrice"
+    },
+    {
+     "n": "2",
+     "titre": "Hide It Pro",
+     "texte": "Se fait passer pour un gestionnaire de volume fonctionnel. Un appui long sur le logo ouvre un écran de verrouillage vers applis, messages et fichiers masqués.",
+     "tag": "Gestionnaire audio"
+    },
+    {
+     "n": "3",
+     "titre": "Keepsafe Photo Vault",
+     "texte": "Chiffre les fichiers et propose un faux code PIN qui ouvre un album factice en cas d’inspection. Sauvegarde cloud privée, même si l’appli est supprimée.",
+     "tag": "Faux album photo"
+    },
+    {
+     "n": "4",
+     "titre": "Vault – Hide Pics, App Lock",
+     "texte": "Très répandue sur Android : cache médias et réseaux sociaux. Mode furtif qui fait disparaître l’icône et alerte photo en cas d’intrusion.",
+     "tag": "Icône invisible"
+    },
+    {
+     "n": "5",
+     "titre": "Best Secret Folder",
+     "texte": "Surtout sur iOS : prend l’allure d’un dossier banal « Mes Utilitaires ». Prend une photo de l’intrus et enregistre sa position GPS.",
+     "tag": "Dossier système"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "type": "bilan",
+   "chapitre": "australie",
+   "eyebrow": "Pour les parents",
+   "titre": "10 applis de cloaking à connaître",
+   "intro": "À retenir : deux calculatrices ou deux horloges sur le téléphone ? Mieux vaut en parler calmement que contrôler.",
+   "chiffre": "6–10",
+   "chiffreLabel": "sur 10 applis",
+   "items": [
+    {
+     "n": "6",
+     "titre": "Vaulty",
+     "texte": "Application iOS aujourd’hui : plusieurs coffres-forts différents selon le code saisi, et selfie silencieux de quiconque entre un mauvais code.",
+     "tag": "Galerie sécurisée"
+    },
+    {
+     "n": "7",
+     "titre": "Clock Vault",
+     "texte": "Ressemble à une horloge qui règle des alarmes. Le mot de passe s’entre en plaçant les aiguilles sur une heure précise, puis en touchant le bouton central.",
+     "tag": "Horloge analogique"
+    },
+    {
+     "n": "8",
+     "titre": "Notepad Vault",
+     "texte": "Un vrai bloc-notes où l’on peut écrire des mémos. Un code tapé dans la barre de recherche ou sur une note déverrouille stockage et navigateur privés.",
+     "tag": "Bloc-notes"
+    },
+    {
+     "n": "9",
+     "titre": "AppLock",
+     "texte": "Verrouille n’importe quelle appli et remplace son icône : une messagerie interdite devient méconnaissable au premier coup d’œil.",
+     "tag": "Icône météo ou horloge"
+    },
+    {
+     "n": "10",
+     "titre": "Parallel Space",
+     "texte": "Outil de clonage légitime détourné pour créer un second compte caché (Snapchat, Instagram, TikTok). iOS 18 et Android 15 proposent aussi des espaces privés natifs.",
+     "tag": "Clone d’application"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "type": "final",
+   "chapitre": "suite",
+   "titre": "Cyberharcèlement",
+   "sousTitre": "Présentation et affiches",
+   "texte": "Télécharger cette présentation et les affiches en flashant ce QR-code.",
+   "qr": "assets/img/qr-dossier.png"
+  }
+ ]
+}
