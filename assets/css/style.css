@@ -3912,20 +3912,23 @@ body.mode-presentation .deck__scene {
 }
 .signature__texte {
   margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.45;
-  color: #161616;
+  /* 18,9 px gras : seuil du « grand texte » — le blanc sur orange reste lisible */
+  font-size: 1.18rem;
+  line-height: 1.4;
+  color: #fff;
+  font-weight: 500;
 }
 .signature__texte strong {
-  color: #161616;
+  color: #fff;
   font-weight: 800;
 }
 .pied .signature__texte a {
-  color: #161616;
-  font-weight: 700;
+  color: #fff;
+  font-weight: 800;
   text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 2px;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgb(255 255 255 / 55%);
 }
 .pied .signature__texte a:hover {
   text-decoration-thickness: 2px;
@@ -3941,4 +3944,10 @@ body.mode-presentation .deck__scene {
     height: 52px;
     border-radius: 50%;
   }
+}
+
+
+/* Garde-fou signature : un <strong> dans un fond sombre reste clair */
+.pied .signature strong {
+  color: inherit;
 }
