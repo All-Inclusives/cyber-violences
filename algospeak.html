@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parlez-vous l’algospeak ? — Le dictionnaire des emojis détournés</title>
+<meta name="description" content="103 emojis détournés, leur sens caché, leur aire d'origine et leur portée réelle : global ou très régional. Le dictionnaire pour comprendre ce que les adolescents disent vraiment.">
+<meta name="theme-color" content="#000091">
+<script>document.documentElement.className += " js";</script>
+<link rel="icon" href="assets/img/marque.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Marianne-Regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/fonts/Marianne-ExtraBold.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=20261203a">
+</head>
+<body>
+<a class="saut-contenu" href="#dictionnaire">Aller au dictionnaire</a>
+
+<header class="entete">
+  <div class="entete__inner">
+    <a class="marque" href="index.html">
+      <img class="marque__logo" src="assets/img/marque.svg" alt="" width="38" height="38">
+      <span class="marque__texte">
+        <span class="marque__nom">Cyberviolences</span>
+        <span class="marque__sous">Comprendre · Dialoguer · Agir</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav-principal" aria-label="Navigation principale">
+      <a class="nav__lien" href="index.html">Accueil</a>
+      <a class="nav__lien" href="presentation.html">Le diaporama</a>
+      <a class="nav__lien" href="dictionnaire.html">Le dictionnaire</a>
+      <a class="nav__lien" href="algospeak.html" aria-current="page">Parlez-vous l’algospeak&nbsp;?</a>
+      <a class="nav__lien" href="ressources.html">Ressources</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-principal"><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="algo-heros">
+    <div class="enveloppe">
+      <p class="surtitre">Comprendre les codes</p>
+      <h1>Parlez-vous l’algospeak&nbsp;?</h1>
+      <p class="algo-heros__chapo">
+        Un épi de maïs pour parler de pornographie, un pouce levé qui devient une insulte, un
+        cœur violet qui dit le désir. Les adolescents n’ont pas inventé une nouvelle langue :
+        ils ont appris à faire passer un sens sous le nez des algorithmes de modération.
+        Voici le dictionnaire — avec, pour chaque symbole, son aire d’origine et sa portée réelle.
+      </p>
+
+      <div class="algo-chiffres">
+        <span><strong>103</strong> emojis décodés</span>
+        <span><strong>5</strong> familles d’usage</span>
+        <span><strong>3</strong> aires culturelles</span>
+        <span><strong>10</strong> seulement sont vraiment universels</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--serre">
+    <div class="enveloppe">
+      <div class="algo-regles">
+        <div class="algo-regle">
+          <p class="pastille pastille--jaune">La règle du faisceau d’indices</p>
+          <h2>Un emoji seul ne prouve rien</h2>
+          <p>
+            C’est la <strong>répétition</strong> sous une photo, l’<strong>association</strong>
+            de plusieurs symboles, ou un changement de comportement qui donne le vrai sens.
+            Un 💀 peut être une blague entre amis comme une moquerie insistante :
+            le symbole n’accuse personne, le contexte si.
+          </p>
+        </div>
+        <div class="algo-regle">
+          <p class="pastille pastille--violet">La vitesse d’obsolescence</p>
+          <h2>Ce qui se sait ne sert plus</h2>
+          <p>
+            Dès qu’un code devient connu des parents ou de la modération, il est abandonné
+            pour une variante visuelle ou phonétique. Ce dictionnaire se périme donc vite —
+            il vaut mieux l’utiliser pour <strong>ouvrir une conversation</strong> que comme
+            une grille de surveillance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--serre section--papier" id="dictionnaire">
+    <div class="enveloppe">
+      <div class="titre-section revele" style="margin-bottom:22px;">
+        <p class="surtitre">Le dictionnaire</p>
+        <h2>Ce que les symboles veulent dire</h2>
+        <p>
+          Chaque fiche donne le sens premier du symbole, puis les sens détournés observés,
+          avec la région où ils ont cours et leur portée. Une même image peut changer
+          complètement de sens d’un continent à l’autre.
+        </p>
+      </div>
+
+      <div class="algo-outils">
+        <div class="champ">
+          <svg width="19" height="19" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6.2" stroke="currentColor" stroke-width="1.9"/><path d="M13.6 13.6L17.5 17.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          <label class="sr-only" for="recherche-emoji">Rechercher un emoji ou un sens</label>
+          <input type="search" id="recherche-emoji" placeholder="Chercher un emoji, un mot, un sens…" autocomplete="off" spellcheck="false">
+          <button class="champ__effacer" type="button" id="effacer-emoji" aria-label="Effacer la recherche">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="algo-filtres">
+          <span class="algo-filtres__label">Famille</span>
+          <div class="filtres" id="filtres-theme" role="group" aria-label="Filtrer par famille d’usage"></div>
+        </div>
+        <div class="algo-filtres">
+          <span class="algo-filtres__label">Aire culturelle</span>
+          <div class="filtres" id="filtres-region" role="group" aria-label="Filtrer par aire culturelle"></div>
+        </div>
+      </div>
+
+      <div class="resultats-entete">
+        <h2 id="titre-emojis" style="font-size:1.15rem;">Tous les emojis</h2>
+        <p id="nb-emojis">103 symboles</p>
+      </div>
+
+      <div class="emoji-grille" id="emoji-grille"></div>
+
+      <div class="vide" id="emoji-vide" hidden>
+        <strong>Aucun symbole ne correspond</strong>
+        Essayez un mot plus large (« corps », « drogue », « rire ») ou retirez un filtre.
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--serre">
+    <div class="enveloppe">
+      <div class="algo-note">
+        <div>
+          <h2 style="font-size:1.25rem;margin-bottom:10px;">Pourquoi « algospeak » et pas « algoleak » ?</h2>
+          <p style="font-size:.95rem;color:#55555f;margin:0;max-width:72ch;">
+            L’image de la fuite — ce qui s’échappe à travers les mailles de l’algorithme — est
+            juste, et « algoleak » est tentant. Mais le terme qui a cours dans les travaux et
+            dans la presse est <strong>algospeak</strong> (d’<em>algorithm</em> et
+            <em>speak</em>) ; « AlgoLeak » désigne par ailleurs un appareil industriel de
+            détection de fuites d’air. Autant employer le mot que vos enfants trouveront
+            s’ils cherchent, et que les journalistes utilisent.
+          </p>
+          <p style="margin-top:14px;">
+            <a class="btn btn--fantome btn--petit" href="fiche.html?t=algospeak">Lire la fiche « Algospeak » du dictionnaire</a>
+          </p>
+        </div>
+        <img src="assets/img/qr-site.png" alt="" width="1080" height="1080" loading="lazy" style="width:110px;height:110px;flex-shrink:0;">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--serre">
+    <div class="enveloppe">
+      <div class="bandeau revele">
+        <div>
+          <p class="bandeau__titre">Un symbole vous inquiète&nbsp;? Ne l’interprétez pas seul.</p>
+          <p class="bandeau__texte">
+            Le 3018 écoute les jeunes comme les parents, gratuitement et anonymement,
+            7j/7 de 9&nbsp;h à 23&nbsp;h. Un professionnel vous aidera à lire la situation,
+            sans dramatiser.
+          </p>
+        </div>
+        <div class="bandeau__actions">
+          <a class="btn" style="--btn-bg:#fff;--btn-fg:var(--bleu);" href="tel:3018">Appeler le 3018</a>
+          <a class="btn btn--fantome" href="dictionnaire.html">Retour au dictionnaire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="enveloppe">
+    <div class="pied__grille">
+      <div>
+        <h3>Cyberviolences</h3>
+        <p style="max-width:42ch;color:#b9b9d0;">
+          Support de sensibilisation du programme pHARe, à destination des parents d’élèves
+          et des équipes éducatives. L’objectif n’est pas de faire peur, mais de rouvrir la
+          conversation.
+        </p>
+      </div>
+      <div>
+        <h3>Le site</h3>
+        <ul>
+          <li><a href="presentation.html">Le diaporama (17 écrans)</a></li>
+          <li><a href="dictionnaire.html">Le dictionnaire (50 mots)</a></li>
+          <li><a href="algospeak.html">Les emojis détournés (103)</a></li>
+          <li><a href="ressources.html#affiches">Les affiches à imprimer</a></li>
+          <li><a href="ressources.html#sources">Les sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Urgence et signalement</h3>
+        <ul>
+          <li><a href="tel:3018">3018 — harcèlement</a></li>
+          <li><a href="https://www.internet-signalement.gouv.fr" rel="noopener">Pharos — contenus illicites</a></li>
+          <li><a href="https://cybermalveillance.gouv.fr" rel="noopener">Cybermalveillance.gouv.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="signature">
+      <a class="signature__logo" href="https://www.all-inclusive.ovh/" rel="noopener" aria-label="All Inclusive — all-inclusive.ovh">
+        <img src="assets/logo/logo.svg" alt="Logo All Inclusive" width="1080" height="1080">
+      </a>
+      <p class="signature__texte">
+        Site créé par <strong>Bruno Ecard</strong>, faisant partie de la collection
+        <strong>All Inclusive</strong>. <a href="https://www.all-inclusive.ovh/" rel="noopener">Plus d’infos sur all-inclusive.ovh</a>.
+      </p>
+    </div>
+    <div class="pied__bas">
+      <p style="margin:0;">© <span data-annee>2026</span> — Programme pHARe. Typographie Marianne (État français).</p>
+      <div class="pied__fin">
+        <span>Contenus issus de deux documents de 2026 (Kidz et family ; guide des significations cachées)</span>
+        <span>Mise à jour&nbsp;: décembre 2026</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/algospeak.js"></script>
+</body>
+</html>

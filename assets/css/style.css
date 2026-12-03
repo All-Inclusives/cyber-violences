@@ -8000,3 +8000,219 @@ body.mode-presentation .deck__scene {
     width: 100%;
   }
 }
+
+/* =========================================================================
+   Page « Parlez-vous l'algospeak ? »
+   ========================================================================= */
+.algo-heros {
+  padding-block: clamp(40px, 6vw, 76px) clamp(26px, 3vw, 38px);
+  background:
+    radial-gradient(circle at 88% 12%, rgb(249 200 70 / 16%), transparent 46%),
+    radial-gradient(circle at 8% 90%, rgb(99 65 155 / 12%), transparent 44%),
+    linear-gradient(180deg, #fff 0%, var(--papier) 100%);
+  border-bottom: 1px solid var(--bord);
+}
+.algo-heros h1 {
+  font-size: clamp(2rem, 4.6vw, 3.5rem);
+  margin-bottom: 16px;
+  max-width: 20ch;
+}
+.algo-heros__chapo {
+  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  color: #41414a;
+  max-width: 68ch;
+  margin-bottom: 26px;
+}
+.algo-chiffres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  align-items: baseline;
+  font-size: 0.88rem;
+  color: var(--gris);
+}
+.algo-chiffres strong {
+  font-size: 1.15rem;
+  color: var(--bleu);
+  font-weight: 800;
+  margin-right: 2px;
+}
+
+.algo-regles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: clamp(16px, 2vw, 24px);
+}
+.algo-regle {
+  background: #fff;
+  border: 1px solid var(--bord);
+  border-radius: var(--r-l);
+  padding: clamp(20px, 2.6vw, 28px);
+  box-shadow: var(--ombre-1);
+}
+.algo-regle h2 {
+  font-size: clamp(1.15rem, 1.7vw, 1.4rem);
+  margin: 14px 0 10px;
+}
+.algo-regle p:last-child {
+  font-size: 0.95rem;
+  color: #45454e;
+  margin: 0;
+}
+
+.algo-outils {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.algo-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+.algo-filtres__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gris);
+  min-width: 104px;
+}
+
+.emoji-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+}
+.emoji {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--bord);
+  border-radius: var(--r-m);
+  padding: 16px 18px 14px;
+  box-shadow: var(--ombre-1);
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+.emoji:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--ombre-2);
+}
+.emoji__tete {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--bord);
+  margin-bottom: 12px;
+}
+.emoji__glyphe {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  font-size: 1.55rem;
+  line-height: 1;
+  background: var(--papier-2);
+  border-radius: 12px;
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+}
+.emoji__titres {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+.emoji__titres h3 {
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+}
+.emoji__initial {
+  font-size: 0.76rem;
+  color: var(--gris);
+  margin-top: 2px;
+}
+.emoji__portee {
+  margin-left: auto;
+  flex-shrink: 0;
+  align-self: flex-start;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--papier-2);
+  color: var(--gris);
+  border: 1px solid var(--bord);
+  white-space: nowrap;
+}
+.emoji__portee--global {
+  background: var(--menthe-tint);
+  color: var(--menthe);
+  border-color: rgb(47 143 104 / 22%);
+}
+.emoji__usages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.emoji__usage p {
+  margin: 0 0 4px;
+  font-size: 0.87rem;
+  line-height: 1.42;
+  color: #3f3f49;
+}
+.emoji__region {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bleu-tint-2);
+  color: var(--bleu);
+  border: 1px solid #dedef2;
+}
+.emoji__region[data-region="asie"] {
+  background: var(--violet-tint);
+  color: var(--violet);
+  border-color: #e2d7f2;
+}
+.emoji__region[data-region="arabe"] {
+  background: var(--menthe-tint);
+  color: var(--menthe);
+  border-color: #cde8dc;
+}
+
+.algo-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 30px;
+  padding: clamp(20px, 3vw, 30px);
+  background: #fff;
+  border: 1px solid var(--bord);
+  border-radius: var(--r-l);
+  box-shadow: var(--ombre-1);
+}
+.algo-note > div {
+  flex: 1 1 380px;
+}
+
+@media (max-width: 780px) {
+  .algo-filtres__label {
+    min-width: 100%;
+    margin-bottom: 2px;
+  }
+  .algo-chiffres {
+    gap: 6px 18px;
+    font-size: 0.82rem;
+  }
+}
+
+.renvoi-algospeak { margin-top: 18px; font-size: 0.92rem; color: var(--gris); }
+.renvoi-algospeak a { font-weight: 700; }

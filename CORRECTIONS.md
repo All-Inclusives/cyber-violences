@@ -295,3 +295,29 @@ Ces formulations circulent beaucoup ; elles sont fausses ou invérifiables.
   présenter comme définitives.
 - Les chiffres d’usage des plateformes bougent vite : la mention « décembre 2026 » dans le
   pied de page donne la date de dernière vérification.
+
+---
+
+## F. Nouvelle page « Parlez-vous l’algospeak ? » (décembre 2026)
+
+Cette page est construite à partir des deux documents fournis en décembre 2026
+(« Ados : les sens cachés des émojis », Kidz et family ; « Guide complet des significations
+cachées des emojis »). Chaque fiche indique le sens premier du symbole, les sens détournés
+observés, l’aire culturelle où ils ont cours et leur portée — globale ou régionale.
+
+**Deux choix éditoriaux à valider :**
+
+1. **« Algoleak » n’a pas été retenu comme terme principal.** La formule est parlante, mais
+   le terme attesté, dans les travaux comme dans la presse, est **algospeak** (d’*algorithm*
+   et *speak*) ; « AlgoLeak » désigne par ailleurs un appareil industriel de détection de
+   fuites d’air, ce qui rendrait toute recherche confuse. L’image de la fuite est donc
+   conservée en introduction, et le dictionnaire porte la fiche « Algospeak », avec une
+   note expliquant l’écart.
+2. **Les emojis « inventés » n’ont pas été ajoutés.** Seuls figurent les symboles
+   documentés par les deux sources, plus quelques variantes dont le sens est largement
+   attesté (cœurs colorés, pistolet à eau, spirale). Aucun symbole n’a été deviné.
+
+Les deux documents citent des usages régionaux dont la vérification indépendante est
+difficile (argot chinois, codes du Golfe). Ils sont présentés comme des observations
+documentées, pas comme des faits établis : la page invite explicitement à ne pas
+interpréter un symbole isolé.

@@ -1,0 +1,2154 @@
+{
+ "meta": {
+  "titre": "Parlez-vous l’algospeak ?",
+  "sousTitre": "Le dictionnaire des emojis détournés",
+  "total": 103,
+  "maj": "décembre 2026",
+  "sources": [
+   "Kidz et family, « Ados : les sens cachés des émojis » (2026)",
+   "« Guide complet des significations cachées des emojis » (2026)"
+  ],
+  "themes": {
+   "sexualite": "Sexualité et contenus intimes",
+   "substances": "Substances et addictions",
+   "harcelement": "Moqueries, harcèlement, idéologies",
+   "humour": "Humour, ironie et codes sociaux",
+   "religion": "Croyances et protection"
+  },
+  "regions": {
+   "occidental": "Monde occidental",
+   "asie": "Asie de l'Est",
+   "arabe": "Monde arabe"
+  }
+ },
+ "emojis": [
+  {
+   "id": "aubergine",
+   "glyphe": "🍆",
+   "nom": "Aubergine",
+   "initial": "Légume",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe masculin, ou référence codée à une agression sexuelle selon le contexte.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "global"
+    },
+    {
+     "sens": "Reprise des codes mondiaux dans les échanges privés.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "global",
+   "recherche": "aubergine legume sexe masculin, ou reference codee a une agression sexuelle selon le contexte. reprise des codes mondiaux dans les echanges prives. monde occidental monde arabe"
+  },
+  {
+   "id": "peche",
+   "glyphe": "🍑",
+   "nom": "Pêche",
+   "initial": "Fruit",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Fesses, parfois poitrine.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "global"
+    },
+    {
+     "sens": "Fesses ou sexe féminin, souvent associée au ravioli.",
+     "region": "Asie de l'Est",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "global",
+   "recherche": "peche fruit fesses, parfois poitrine. fesses ou sexe feminin, souvent associee au ravioli. monde occidental asie de l'est"
+  },
+  {
+   "id": "nouilles",
+   "glyphe": "🍜",
+   "nom": "Bol de nouilles",
+   "initial": "Plat japonais",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "« Nudes » : photos dénudées, par proximité phonétique avec l'anglais noodles.",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "bol de nouilles plat japonais « nudes » : photos denudees, par proximite phonetique avec l'anglais noodles. monde anglophone"
+  },
+  {
+   "id": "cerises",
+   "glyphe": "🍒",
+   "nom": "Cerises",
+   "initial": "Fruit",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Poitrine, testicules, ou parfois référence à une personne mineure.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cerises fruit poitrine, testicules, ou parfois reference a une personne mineure. monde occidental"
+  },
+  {
+   "id": "banane",
+   "glyphe": "🍌",
+   "nom": "Banane",
+   "initial": "Fruit",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe masculin.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Remplace localement l'aubergine, moins utilisée.",
+     "region": "Asie de l'Est",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "banane fruit sexe masculin. remplace localement l'aubergine, moins utilisee. monde occidental asie de l'est"
+  },
+  {
+   "id": "hotdog",
+   "glyphe": "🌭",
+   "nom": "Hot-dog",
+   "initial": "Sandwich",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe masculin, ou anticipation d'un rapport.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "hot-dog sandwich sexe masculin, ou anticipation d'un rapport. monde occidental"
+  },
+  {
+   "id": "taco",
+   "glyphe": "🌮",
+   "nom": "Taco",
+   "initial": "Spécialité mexicaine",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe féminin (glissement de l'argot anglais pussy / taco).",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "taco specialite mexicaine sexe feminin (glissement de l'argot anglais pussy / taco). monde anglophone"
+  },
+  {
+   "id": "chat-souriant",
+   "glyphe": "😺",
+   "nom": "Chat qui sourit",
+   "initial": "Chat",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe féminin, employé avec le taco.",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "chat qui sourit chat sexe feminin, employe avec le taco. monde anglophone"
+  },
+  {
+   "id": "gouttes",
+   "glyphe": "💦",
+   "nom": "Gouttes de sueur",
+   "initial": "Sueur",
+   "themes": [
+    "sexualite",
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Fluides corporels, excitation, orgasme.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Gêne, embarras, stress social — héritage du manga, sans connotation sexuelle.",
+     "region": "Japon, Corée du Sud",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "gouttes de sueur sueur fluides corporels, excitation, orgasme. gene, embarras, stress social — heritage du manga, sans connotation sexuelle. monde occidental japon, coree du sud"
+  },
+  {
+   "id": "langue",
+   "glyphe": "👅",
+   "nom": "Langue tirée",
+   "initial": "Langue",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe oral ou désir physique.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "langue tiree langue sexe oral ou desir physique. monde occidental"
+  },
+  {
+   "id": "mais",
+   "glyphe": "🌽",
+   "nom": "Épi de maïs",
+   "initial": "Céréale",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Pornographie (rime anglaise corn / porn).",
+     "region": "Monde anglophone et TikTok",
+     "regionCle": "occidental",
+     "portee": "global"
+    }
+   ],
+   "portee": "global",
+   "recherche": "epi de mais cereale pornographie (rime anglaise corn / porn). monde anglophone et tiktok"
+  },
+  {
+   "id": "chapiteau",
+   "glyphe": "🎪",
+   "nom": "Chapiteau de cirque",
+   "initial": "Cirque",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Érection (métaphore du chapiteau sous le pantalon).",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "chapiteau de cirque cirque erection (metaphore du chapiteau sous le pantalon). monde anglophone"
+  },
+  {
+   "id": "volcan",
+   "glyphe": "🌋",
+   "nom": "Volcan en éruption",
+   "initial": "Volcan",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Orgasme.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "volcan en eruption volcan orgasme. monde occidental"
+  },
+  {
+   "id": "cerveau",
+   "glyphe": "🧠",
+   "nom": "Cerveau",
+   "initial": "Anatomie",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Fellation (argot anglais giving brain / giving head).",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cerveau anatomie fellation (argot anglais giving brain / giving head). monde anglophone"
+  },
+  {
+   "id": "marteau",
+   "glyphe": "🔨",
+   "nom": "Marteau",
+   "initial": "Outil",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Acte sexuel (nailing / screwing), avec le tournevis.",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "marteau outil acte sexuel (nailing / screwing), avec le tournevis. monde anglophone"
+  },
+  {
+   "id": "tournevis",
+   "glyphe": "🪛",
+   "nom": "Tournevis",
+   "initial": "Outil",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Rapport sexuel (screwing).",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "tournevis outil rapport sexuel (screwing). monde anglophone"
+  },
+  {
+   "id": "surchauffe",
+   "glyphe": "🥵",
+   "nom": "Visage en surchauffe",
+   "initial": "Émotion",
+   "themes": [
+    "sexualite",
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Attirance physique intense ; quelqu'un de très attirant (hot).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "visage en surchauffe emotion attirance physique intense ; quelqu'un de tres attirant (hot). monde occidental"
+  },
+  {
+   "id": "narquois",
+   "glyphe": "😏",
+   "nom": "Visage narquois",
+   "initial": "Émotion",
+   "themes": [
+    "sexualite",
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Sous-entendu sexuel, flirt, invitation complice.",
+     "region": "Monde entier",
+     "regionCle": "occidental",
+     "portee": "global"
+    }
+   ],
+   "portee": "global",
+   "recherche": "visage narquois emotion sous-entendu sexuel, flirt, invitation complice. monde entier"
+  },
+  {
+   "id": "cornes",
+   "glyphe": "😈",
+   "nom": "Visage avec cornes",
+   "initial": "Émotion",
+   "themes": [
+    "sexualite",
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Envie d'un rapport sexuel, esprit coquin.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "visage avec cornes emotion envie d'un rapport sexuel, esprit coquin. monde occidental"
+  },
+  {
+   "id": "coeur-violet",
+   "glyphe": "💜",
+   "nom": "Cœur violet",
+   "initial": "Émotion",
+   "themes": [
+    "sexualite",
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Désir sexuel, par opposition aux autres cœurs ; ou appartenance à une communauté de fans.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cœur violet emotion desir sexuel, par opposition aux autres cœurs ; ou appartenance a une communaute de fans. monde occidental"
+  },
+  {
+   "id": "ravioli",
+   "glyphe": "🥟",
+   "nom": "Ravioli",
+   "initial": "Cuisine asiatique",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe féminin (métaphore du ravioli plié), avec la pêche.",
+     "region": "Chine, Japon",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "ravioli cuisine asiatique sexe feminin (metaphore du ravioli plie), avec la peche. chine, japon"
+  },
+  {
+   "id": "voiture",
+   "glyphe": "🚗",
+   "nom": "Voiture",
+   "initial": "Transport",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Contenu sexuel ou pornographique (« monter dans la voiture », kai che = conduire).",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "voiture transport contenu sexuel ou pornographique (« monter dans la voiture », kai che = conduire). chine"
+  },
+  {
+   "id": "fraise",
+   "glyphe": "🍓",
+   "nom": "Fraise",
+   "initial": "Fruit",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Suçon dans le cou (« planter des fraises »).",
+     "region": "Chine, Taïwan",
+     "regionCle": "asie",
+     "portee": "regional"
+    },
+    {
+     "sens": "Désir physique, baiser, attirance.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "fraise fruit sucon dans le cou (« planter des fraises »). desir physique, baiser, attirance. chine, taiwan monde arabe"
+  },
+  {
+   "id": "interdit",
+   "glyphe": "🔞",
+   "nom": "Interdit aux moins de 18 ans",
+   "initial": "Panneau",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Contenu sexuel explicite, sexting, discussion intime.",
+     "region": "Moyen-Orient, Maghreb",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "interdit aux moins de 18 ans panneau contenu sexuel explicite, sexting, discussion intime. moyen-orient, maghreb"
+  },
+  {
+   "id": "miel",
+   "glyphe": "🍯",
+   "nom": "Pot de miel",
+   "initial": "Aliment",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Séduction, personne très attirante, relation intime.",
+     "region": "Pays du Golfe, Levant",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "pot de miel aliment seduction, personne tres attirante, relation intime. pays du golfe, levant"
+  },
+  {
+   "id": "levres",
+   "glyphe": "🫦",
+   "nom": "Lèvres mordues",
+   "initial": "Émotion",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Désir physique, baiser, attirance.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "levres mordues emotion desir physique, baiser, attirance. monde arabe"
+  },
+  {
+   "id": "pizza",
+   "glyphe": "🍕",
+   "nom": "Pizza",
+   "initial": "Aliment",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Pédopornographie.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "pizza aliment pedopornographie. monde occidental"
+  },
+  {
+   "id": "donuts",
+   "glyphe": "🍩",
+   "nom": "Donut",
+   "initial": "Aliment",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Sexe anal.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "donut aliment sexe anal. monde occidental"
+  },
+  {
+   "id": "poing",
+   "glyphe": "✊",
+   "nom": "Poing levé",
+   "initial": "Geste",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Masturbation, souvent associé aux gouttes.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "poing leve geste masturbation, souvent associe aux gouttes. monde occidental"
+  },
+  {
+   "id": "yeux",
+   "glyphe": "👀",
+   "nom": "Yeux",
+   "initial": "Émotion",
+   "themes": [
+    "sexualite",
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Échange de nudes ; demande discrète d'une photo.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Curiosité, guetter un potin, surveiller une situation.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "yeux emotion echange de nudes ; demande discrete d'une photo. curiosite, guetter un potin, surveiller une situation. monde occidental monde occidental"
+  },
+  {
+   "id": "herbe",
+   "glyphe": "🌿",
+   "nom": "Herbe",
+   "initial": "Plante",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cannabis.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "global"
+    },
+    {
+     "sens": "Cannabis (kif, beuh).",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "global",
+   "recherche": "herbe plante cannabis. cannabis (kif, beuh). monde occidental monde arabe"
+  },
+  {
+   "id": "feuille",
+   "glyphe": "🍃",
+   "nom": "Feuille",
+   "initial": "Plante",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cannabis, variante de l'herbe.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Cannabis, sur les messageries chiffrées.",
+     "region": "Asie du Sud-Est",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "feuille plante cannabis, variante de l'herbe. cannabis, sur les messageries chiffrees. monde occidental asie du sud-est"
+  },
+  {
+   "id": "brocoli",
+   "glyphe": "🥦",
+   "nom": "Brocoli",
+   "initial": "Légume",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cannabis, variante visuelle de l'herbe.",
+     "region": "France, monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "brocoli legume cannabis, variante visuelle de l'herbe. france, monde occidental"
+  },
+  {
+   "id": "trefle",
+   "glyphe": "🍀",
+   "nom": "Trèfle",
+   "initial": "Plante",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cannabis, variante de l'herbe.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "trefle plante cannabis, variante de l'herbe. monde occidental"
+  },
+  {
+   "id": "flocon",
+   "glyphe": "❄️",
+   "nom": "Flocon de neige",
+   "initial": "Météo",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cocaïne (neige, snow).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Méthamphétamine, appelée « ice ».",
+     "region": "Asie de l'Est",
+     "regionCle": "asie",
+     "portee": "regional"
+    },
+    {
+     "sens": "Cocaïne ou drogue en poudre.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "flocon de neige meteo cocaine (neige, snow). methamphetamine, appelee « ice ». cocaine ou drogue en poudre. monde occidental asie de l'est monde arabe"
+  },
+  {
+   "id": "cle",
+   "glyphe": "🔑",
+   "nom": "Clé",
+   "initial": "Objet",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cocaïne prise sur le bout d'une clé (key bump).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cle objet cocaine prise sur le bout d'une cle (key bump). monde occidental"
+  },
+  {
+   "id": "billard",
+   "glyphe": "🎱",
+   "nom": "Boule de billard n°8",
+   "initial": "Jeu",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cocaïne, ou vente de drogue (eight-ball = 3,5 g).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "boule de billard n°8 jeu cocaine, ou vente de drogue (eight-ball = 3,5 g). monde occidental"
+  },
+  {
+   "id": "bonbon",
+   "glyphe": "🍬",
+   "nom": "Bonbon",
+   "initial": "Confiserie",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Ecstasy, MDMA, drogues de synthèse.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Ecstasy ou kétamine en soirée.",
+     "region": "Asie de l'Est",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "bonbon confiserie ecstasy, mdma, drogues de synthese. ecstasy ou ketamine en soiree. monde occidental asie de l'est"
+  },
+  {
+   "id": "sucette",
+   "glyphe": "🍭",
+   "nom": "Sucette",
+   "initial": "Confiserie",
+   "themes": [
+    "substances",
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Ecstasy ou drogue de synthèse.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Personne fayotte, lèche-botte.",
+     "region": "France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "sucette confiserie ecstasy ou drogue de synthese. personne fayotte, leche-botte. monde occidental france"
+  },
+  {
+   "id": "gelule",
+   "glyphe": "💊",
+   "nom": "Gélule",
+   "initial": "Médicament",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Médicaments détournés (Xanax, codéine), ecstasy.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Prégabaline, tramadol, captagon.",
+     "region": "Maghreb, Moyen-Orient",
+     "regionCle": "arabe",
+     "portee": "regional"
+    },
+    {
+     "sens": "« Il n'y a plus rien à faire pour toi » (prends tes médicaments).",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "gelule medicament medicaments detournes (xanax, codeine), ecstasy. pregabaline, tramadol, captagon. « il n'y a plus rien a faire pour toi » (prends tes medicaments). monde occidental maghreb, moyen-orient chine"
+  },
+  {
+   "id": "cheval",
+   "glyphe": "🐎",
+   "nom": "Cheval",
+   "initial": "Animal",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Kétamine, anesthésique vétérinaire détourné.",
+     "region": "Europe et Amérique du Nord",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cheval animal ketamine, anesthesique veterinaire detourne. europe et amerique du nord"
+  },
+  {
+   "id": "champignon",
+   "glyphe": "🍄",
+   "nom": "Champignon",
+   "initial": "Nature",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Champignons hallucinogènes (psilocybine).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "champignon nature champignons hallucinogenes (psilocybine). monde occidental"
+  },
+  {
+   "id": "dragon",
+   "glyphe": "🐉",
+   "nom": "Dragon",
+   "initial": "Fantastique",
+   "themes": [
+    "substances",
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Héroïne (chasing the dragon).",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Détourné du manga One Piece pour désigner une supposée « élite juive mondiale » : discours antisémites et complotistes.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "dragon fantastique heroine (chasing the dragon). detourne du manga one piece pour designer une supposee « elite juive mondiale » : discours antisemites et complotistes. monde anglophone monde occidental"
+  },
+  {
+   "id": "seringue",
+   "glyphe": "💉",
+   "nom": "Seringue",
+   "initial": "Médical",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Héroïne (injection).",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "seringue medical heroine (injection). monde anglophone"
+  },
+  {
+   "id": "diamant",
+   "glyphe": "💎",
+   "nom": "Diamant",
+   "initial": "Objet",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Méthamphétamine (crystal meth).",
+     "region": "Amérique du Nord",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "diamant objet methamphetamine (crystal meth). amerique du nord"
+  },
+  {
+   "id": "jus",
+   "glyphe": "🧃",
+   "nom": "Brique de jus",
+   "initial": "Boisson",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "« Lean » / purple drank : codéine, soda et sirop, dans le rap et la trap.",
+     "region": "Amérique du Nord, Europe de l'Ouest",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Alcool dissimulé.",
+     "region": "Pays du Golfe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "brique de jus boisson « lean » / purple drank : codeine, soda et sirop, dans le rap et la trap. alcool dissimule. amerique du nord, europe de l'ouest pays du golfe"
+  },
+  {
+   "id": "prise",
+   "glyphe": "🔌",
+   "nom": "Prise électrique",
+   "initial": "Objet",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Revendeur, dealer (the plug, celui qui « branche »).",
+     "region": "Monde occidental, France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "prise electrique objet revendeur, dealer (the plug, celui qui « branche »). monde occidental, france"
+  },
+  {
+   "id": "souffle",
+   "glyphe": "💨",
+   "nom": "Souffle",
+   "initial": "Effet",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Vapotage, joint, ou le fait de fuir.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Chicha, cigarette électronique.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "souffle effet vapotage, joint, ou le fait de fuir. chicha, cigarette electronique. monde occidental monde arabe"
+  },
+  {
+   "id": "pompe",
+   "glyphe": "⛽",
+   "nom": "Pompe à essence",
+   "initial": "Objet",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Produit très fort, de haute qualité (gas).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "pompe a essence objet produit tres fort, de haute qualite (gas). monde occidental"
+  },
+  {
+   "id": "etourdi",
+   "glyphe": "🥴",
+   "nom": "Visage étourdi",
+   "initial": "Émotion",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Être ivre ou défoncé (high / drunk).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "visage etourdi emotion etre ivre ou defonce (high / drunk). monde occidental"
+  },
+  {
+   "id": "chocolat",
+   "glyphe": "🍫",
+   "nom": "Tablette de chocolat",
+   "initial": "Aliment",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Résine de cannabis, haschich (métaphore de la plaquette brune).",
+     "region": "Maghreb, Moyen-Orient",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "tablette de chocolat aliment resine de cannabis, haschich (metaphore de la plaquette brune). maghreb, moyen-orient"
+  },
+  {
+   "id": "riz",
+   "glyphe": "🍚",
+   "nom": "Bol de riz",
+   "initial": "Aliment",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cocaïne ou drogue en poudre.",
+     "region": "Moyen-Orient, Afrique du Nord",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "bol de riz aliment cocaine ou drogue en poudre. moyen-orient, afrique du nord"
+  },
+  {
+   "id": "palmier",
+   "glyphe": "🌴",
+   "nom": "Palmier",
+   "initial": "Nature",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Cannabis, avec l'herbe et la feuille.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "palmier nature cannabis, avec l'herbe et la feuille. monde arabe"
+  },
+  {
+   "id": "bouteille",
+   "glyphe": "🍾",
+   "nom": "Bouteille",
+   "initial": "Boisson",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Alcool dissimulé, pour évoquer une soirée sans montrer de bouteille.",
+     "region": "Pays du Golfe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "bouteille boisson alcool dissimule, pour evoquer une soiree sans montrer de bouteille. pays du golfe"
+  },
+  {
+   "id": "ballon",
+   "glyphe": "🎈",
+   "nom": "Ballon",
+   "initial": "Objet",
+   "themes": [
+    "substances"
+   ],
+   "usages": [
+    {
+     "sens": "Protoxyde d'azote, le « gaz hilarant ».",
+     "region": "France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "ballon objet protoxyde d'azote, le « gaz hilarant ». france"
+  },
+  {
+   "id": "grenouille",
+   "glyphe": "🐸",
+   "nom": "Grenouille",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "« Tu es moche » : moquerie sur le physique ; référence au mème Pepe.",
+     "region": "France, Europe",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Personne hypocrite ou mauvaise langue.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "grenouille animal « tu es moche » : moquerie sur le physique ; reference au meme pepe. personne hypocrite ou mauvaise langue. france, europe monde arabe"
+  },
+  {
+   "id": "cochon",
+   "glyphe": "🐷",
+   "nom": "Cochon",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Grossophobie : attaque sur le poids, l'apparence ou l'alimentation.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cochon animal grossophobie : attaque sur le poids, l'apparence ou l'alimentation. monde occidental"
+  },
+  {
+   "id": "clown",
+   "glyphe": "🤡",
+   "nom": "Visage de clown",
+   "initial": "Émotion",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Ridiculiser, faire passer pour stupide.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "visage de clown emotion ridiculiser, faire passer pour stupide. monde occidental"
+  },
+  {
+   "id": "serpent",
+   "glyphe": "🐍",
+   "nom": "Serpent",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Hypocrite, traître, personne qui parle dans le dos.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Traître ; particulièrement fort dans les échanges.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "serpent animal hypocrite, traitre, personne qui parle dans le dos. traitre ; particulierement fort dans les echanges. monde occidental monde arabe"
+  },
+  {
+   "id": "singe",
+   "glyphe": "🐒",
+   "nom": "Singe",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Insulte raciste contre les personnes noires ou métisses, notamment sous les vidéos et les photos.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "singe animal insulte raciste contre les personnes noires ou metisses, notamment sous les videos et les photos. monde occidental"
+  },
+  {
+   "id": "orang-outan",
+   "glyphe": "🦧",
+   "nom": "Orang-outan",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Même usage raciste que le singe.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "orang-outan animal meme usage raciste que le singe. monde occidental"
+  },
+  {
+   "id": "vernis",
+   "glyphe": "💅",
+   "nom": "Vernis à ongles",
+   "initial": "Beauté",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Mépris, indifférence hautaine.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Moquerie homophobe lorsqu'il est spammé sous les publications d'un garçon.",
+     "region": "France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Arrogance assumée, attitude diva.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "vernis a ongles beaute mepris, indifference hautaine. moquerie homophobe lorsqu'il est spamme sous les publications d'un garcon. arrogance assumee, attitude diva. monde occidental france monde arabe"
+  },
+  {
+   "id": "mouton",
+   "glyphe": "🐑",
+   "nom": "Mouton",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Suiveur, personne sans personnalité.",
+     "region": "France, monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Personne naïve, suiveuse.",
+     "region": "Maghreb, Moyen-Orient",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "mouton animal suiveur, personne sans personnalite. personne naive, suiveuse. france, monde occidental maghreb, moyen-orient"
+  },
+  {
+   "id": "fantome",
+   "glyphe": "👻",
+   "nom": "Fantôme",
+   "initial": "Fantastique",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "« Tu n'existes pas pour nous » : ostracisme, ghosting.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Invitation à passer sur Snapchat pour échanger des photos sans laisser de trace.",
+     "region": "Pays du Golfe, Maghreb",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "fantome fantastique « tu n'existes pas pour nous » : ostracisme, ghosting. invitation a passer sur snapchat pour echanger des photos sans laisser de trace. monde occidental pays du golfe, maghreb"
+  },
+  {
+   "id": "couteau",
+   "glyphe": "🔪",
+   "nom": "Couteau",
+   "initial": "Objet",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Menace de violence.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "couteau objet menace de violence. monde occidental"
+  },
+  {
+   "id": "pistolet",
+   "glyphe": "🔫",
+   "nom": "Pistolet à eau",
+   "initial": "Objet",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Exaspération extrême, envie d'en finir avec une situation (souvent humoristique).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "pistolet a eau objet exasperation extreme, envie d'en finir avec une situation (souvent humoristique). monde occidental"
+  },
+  {
+   "id": "cent",
+   "glyphe": "💯",
+   "nom": "Cent points",
+   "initial": "Symbole",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Approbation totale, parfois détourné dans la sphère masculiniste et « incel » (règle du 80/20).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cent points symbole approbation totale, parfois detourne dans la sphere masculiniste et « incel » (regle du 80/20). monde occidental"
+  },
+  {
+   "id": "eclairs",
+   "glyphe": "⚡⚡",
+   "nom": "Deux éclairs",
+   "initial": "Météo",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Code d'exclusion « Super Straight » (rejet des personnes transgenres) ; aussi référence néonazie « SS ».",
+     "region": "Monde occidental, TikTok",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "deux eclairs meteo code d'exclusion « super straight » (rejet des personnes transgenres) ; aussi reference neonazie « ss ». monde occidental, tiktok"
+  },
+  {
+   "id": "ours",
+   "glyphe": "🧸",
+   "nom": "Ours en peluche",
+   "initial": "Jouet",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Symbole faussement innocent, parfois utilisé dans des stratégies de manipulation affective (grooming).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "ours en peluche jouet symbole faussement innocent, parfois utilise dans des strategies de manipulation affective (grooming). monde occidental"
+  },
+  {
+   "id": "colere",
+   "glyphe": "💢",
+   "nom": "Symbole de colère",
+   "initial": "Manga",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Agacement, nerf à vif (la veine qui gonfle sur le front).",
+     "region": "Japon, Corée du Sud",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "symbole de colere manga agacement, nerf a vif (la veine qui gonfle sur le front). japon, coree du sud"
+  },
+  {
+   "id": "crabe",
+   "glyphe": "🦀",
+   "nom": "Crabe",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Censure d'État (homophone de hexie, « harmonie »).",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "crabe animal censure d'etat (homophone de hexie, « harmonie »). chine"
+  },
+  {
+   "id": "pasteque",
+   "glyphe": "🍉",
+   "nom": "Pastèque",
+   "initial": "Fruit",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Suivre un scandale, observer un drama en spectateur (« manger de la pastèque »).",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "pasteque fruit suivre un scandale, observer un drama en spectateur (« manger de la pasteque »). chine"
+  },
+  {
+   "id": "the",
+   "glyphe": "🍵",
+   "nom": "Tasse de thé vert",
+   "initial": "Boisson",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Personne hypocrite qui joue les innocentes (green tea bitch).",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "tasse de the vert boisson personne hypocrite qui joue les innocentes (green tea bitch). chine"
+  },
+  {
+   "id": "scorpion",
+   "glyphe": "🦂",
+   "nom": "Scorpion",
+   "initial": "Animal",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Personne hypocrite ou mauvaise langue ; traître.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "scorpion animal personne hypocrite ou mauvaise langue ; traitre. monde arabe"
+  },
+  {
+   "id": "arbre",
+   "glyphe": "🌳",
+   "nom": "Arbre",
+   "initial": "Nature",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Détournement raciste : désigne des personnes maghrébines, par proximité de sonorité.",
+     "region": "France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "arbre nature detournement raciste : designe des personnes maghrebines, par proximite de sonorite. france"
+  },
+  {
+   "id": "berlingot",
+   "glyphe": "🧃",
+   "nom": "Berlingot de jus de fruit",
+   "initial": "Boisson",
+   "themes": [
+    "harcelement"
+   ],
+   "usages": [
+    {
+     "sens": "Proximité phonétique juice / Jews : cible la communauté juive en contournant les filtres.",
+     "region": "Monde anglophone",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "berlingot de jus de fruit boisson proximite phonetique juice / jews : cible la communaute juive en contournant les filtres. monde anglophone"
+  },
+  {
+   "id": "crotte",
+   "glyphe": "💩",
+   "nom": "Tas de caca souriant",
+   "initial": "Symbole",
+   "themes": [
+    "harcelement",
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Humilier, dégrader, exclure.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Bonne chance, bonheur (unko / un, jeu de mots).",
+     "region": "Japon",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "tas de caca souriant symbole humilier, degrader, exclure. bonne chance, bonheur (unko / un, jeu de mots). monde occidental japon"
+  },
+  {
+   "id": "crane",
+   "glyphe": "💀",
+   "nom": "Crâne",
+   "initial": "Symbole",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "« Mort de rire », remplace 😂 jugé vieux par les adolescents.",
+     "region": "Monde entier",
+     "regionCle": "occidental",
+     "portee": "global"
+    }
+   ],
+   "portee": "global",
+   "recherche": "crane symbole « mort de rire », remplace 😂 juge vieux par les adolescents. monde entier"
+  },
+  {
+   "id": "pleure",
+   "glyphe": "😭",
+   "nom": "Visage qui pleure",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Rire incontrôlable ou émotion positive intense (« c'est trop drôle »).",
+     "region": "Monde entier",
+     "regionCle": "occidental",
+     "portee": "global"
+    }
+   ],
+   "portee": "global",
+   "recherche": "visage qui pleure emotion rire incontrolable ou emotion positive intense (« c'est trop drole »). monde entier"
+  },
+  {
+   "id": "souriant",
+   "glyphe": "🙂",
+   "nom": "Visage légèrement souriant",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Sarcasme, malaise, agressivité passive ou résignation.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Mépris total, hostilité froide : l'emoji le plus passif-agressif du pays.",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "visage legerement souriant emotion sarcasme, malaise, agressivite passive ou resignation. mepris total, hostilite froide : l'emoji le plus passif-agressif du pays. monde occidental chine"
+  },
+  {
+   "id": "fondant",
+   "glyphe": "🫠",
+   "nom": "Visage qui fond",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Gêne intense, honte, envie de disparaître, épuisement mental.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "visage qui fond emotion gene intense, honte, envie de disparaitre, epuisement mental. monde occidental"
+  },
+  {
+   "id": "envers",
+   "glyphe": "🙃",
+   "nom": "Visage à l'envers",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Ironie, second degré, absurdité d'une situation.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "visage a l'envers emotion ironie, second degre, absurdite d'une situation. monde occidental"
+  },
+  {
+   "id": "feu",
+   "glyphe": "🔥",
+   "nom": "Flamme",
+   "initial": "Nature",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Génial, stylé, incroyable (lit / fire), ou personne très séduisante.",
+     "region": "Monde entier",
+     "regionCle": "occidental",
+     "portee": "global"
+    }
+   ],
+   "portee": "global",
+   "recherche": "flamme nature genial, style, incroyable (lit / fire), ou personne tres seduisante. monde entier"
+  },
+  {
+   "id": "chevre",
+   "glyphe": "🐐",
+   "nom": "Chèvre",
+   "initial": "Animal",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Le meilleur de tous les temps (GOAT, Greatest Of All Time).",
+     "region": "Monde entier",
+     "regionCle": "occidental",
+     "portee": "global"
+    }
+   ],
+   "portee": "global",
+   "recherche": "chevre animal le meilleur de tous les temps (goat, greatest of all time). monde entier"
+  },
+  {
+   "id": "casquette",
+   "glyphe": "🧢",
+   "nom": "Casquette",
+   "initial": "Vêtement",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Mensonge (« no cap » = sans mentir).",
+     "region": "France, monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "casquette vetement mensonge (« no cap » = sans mentir). france, monde occidental"
+  },
+  {
+   "id": "drapeau",
+   "glyphe": "🚩",
+   "nom": "Drapeau rouge",
+   "initial": "Symbole",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "« Red flag » : signal d'alarme sur un comportement toxique.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "drapeau rouge symbole « red flag » : signal d'alarme sur un comportement toxique. monde occidental"
+  },
+  {
+   "id": "main-pincee",
+   "glyphe": "🤌",
+   "nom": "Main pincée",
+   "initial": "Geste",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Perfection (« chef's kiss »), ou ironie et incompréhension.",
+     "region": "Monde occidental, influence italienne",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "main pincee geste perfection (« chef's kiss »), ou ironie et incomprehension. monde occidental, influence italienne"
+  },
+  {
+   "id": "moai",
+   "glyphe": "🗿",
+   "nom": "Statue Moaï",
+   "initial": "Statue",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Impassibilité, stoïcisme, humour pince-sans-rire (bruh).",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "statue moai statue impassibilite, stoicisme, humour pince-sans-rire (bruh). monde occidental"
+  },
+  {
+   "id": "epingle",
+   "glyphe": "📍",
+   "nom": "Épingle de localisation",
+   "initial": "Symbole",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "« Envoie ta position » : demande de rendez-vous ou repérage.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "epingle de localisation symbole « envoie ta position » : demande de rendez-vous ou reperage. monde occidental"
+  },
+  {
+   "id": "pouce",
+   "glyphe": "👍",
+   "nom": "Pouce levé",
+   "initial": "Geste",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Sarcasme ou froideur quand il est envoyé seul par un jeune.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    },
+    {
+     "sens": "Insulte obscène, équivalent d'un doigt d'honneur.",
+     "region": "Irak, Iran, Afghanistan",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "pouce leve geste sarcasme ou froideur quand il est envoye seul par un jeune. insulte obscene, equivalent d'un doigt d'honneur. monde occidental irak, iran, afghanistan"
+  },
+  {
+   "id": "applaudissements",
+   "glyphe": "👏",
+   "nom": "Mains qui applaudissent",
+   "initial": "Geste",
+   "themes": [
+    "sexualite"
+   ],
+   "usages": [
+    {
+     "sens": "Rapport sexuel (pa-pa-pa, onomatopée visuelle).",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "mains qui applaudissent geste rapport sexuel (pa-pa-pa, onomatopee visuelle). chine"
+  },
+  {
+   "id": "main",
+   "glyphe": "👋",
+   "nom": "Main qui fait signe",
+   "initial": "Geste",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Rupture définitive : « adieu, ne me parle plus ».",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "main qui fait signe geste rupture definitive : « adieu, ne me parle plus ». chine"
+  },
+  {
+   "id": "inclinaison",
+   "glyphe": "🙇",
+   "nom": "Personne qui s'incline",
+   "initial": "Geste",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Excuses formelles, supplique ou remerciement.",
+     "region": "Japon, Corée du Sud",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "personne qui s'incline geste excuses formelles, supplique ou remerciement. japon, coree du sud"
+  },
+  {
+   "id": "chien",
+   "glyphe": "🐶",
+   "nom": "Tête de chien",
+   "initial": "Animal",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Célibataire (« chien célibataire »), ou mème Doge.",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "tete de chien animal celibataire (« chien celibataire »), ou meme doge. chine"
+  },
+  {
+   "id": "citron",
+   "glyphe": "🍋",
+   "nom": "Citron",
+   "initial": "Fruit",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Jalousie amoureuse (« devenir un citron »).",
+     "region": "Chine",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "citron fruit jalousie amoureuse (« devenir un citron »). chine"
+  },
+  {
+   "id": "spirale",
+   "glyphe": "🌀",
+   "nom": "Spirale",
+   "initial": "Symbole",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Anxiété, confusion, tête qui tourne.",
+     "region": "Monde occidental",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "spirale symbole anxiete, confusion, tete qui tourne. monde occidental"
+  },
+  {
+   "id": "coeur-jaune",
+   "glyphe": "💛",
+   "nom": "Cœur jaune",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "« Intéressé(e) et toi ? » dans les échanges de séduction.",
+     "region": "France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cœur jaune emotion « interesse(e) et toi ? » dans les echanges de seduction. france"
+  },
+  {
+   "id": "coeur-orange",
+   "glyphe": "🧡",
+   "nom": "Cœur orange",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "« Tout ira bien » : réconfort.",
+     "region": "France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cœur orange emotion « tout ira bien » : reconfort. france"
+  },
+  {
+   "id": "coeur-rose",
+   "glyphe": "🩷",
+   "nom": "Cœur rose",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "« Intéressé(e) mais pas pour le sexe ».",
+     "region": "France",
+     "regionCle": "occidental",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "cœur rose emotion « interesse(e) mais pas pour le sexe ». france"
+  },
+  {
+   "id": "coeur-rouge",
+   "glyphe": "❤️",
+   "nom": "Cœur rouge",
+   "initial": "Émotion",
+   "themes": [
+    "humour"
+   ],
+   "usages": [
+    {
+     "sens": "Amour, dans son sens premier — mais le contexte peut le charger.",
+     "region": "Monde entier",
+     "regionCle": "occidental",
+     "portee": "global"
+    }
+   ],
+   "portee": "global",
+   "recherche": "cœur rouge emotion amour, dans son sens premier — mais le contexte peut le charger. monde entier"
+  },
+  {
+   "id": "paumes",
+   "glyphe": "🤲",
+   "nom": "Paumes vers le ciel",
+   "initial": "Geste",
+   "themes": [
+    "religion"
+   ],
+   "usages": [
+    {
+     "sens": "Invocation, prière (Dou'a), là où les mains jointes sont parfois évitées.",
+     "region": "Monde arabe et musulman",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "paumes vers le ciel geste invocation, priere (dou'a), la ou les mains jointes sont parfois evitees. monde arabe et musulman"
+  },
+  {
+   "id": "nazar",
+   "glyphe": "🧿",
+   "nom": "Amulette bleue",
+   "initial": "Objet",
+   "themes": [
+    "religion"
+   ],
+   "usages": [
+    {
+     "sens": "Protection contre le mauvais œil (Al-Ayn) et la jalousie.",
+     "region": "Moyen-Orient, Maghreb, Turquie",
+     "regionCle": "arabe",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "amulette bleue objet protection contre le mauvais œil (al-ayn) et la jalousie. moyen-orient, maghreb, turquie"
+  },
+  {
+   "id": "mains-jointes",
+   "glyphe": "🙏",
+   "nom": "Mains jointes",
+   "initial": "Geste",
+   "themes": [
+    "religion"
+   ],
+   "usages": [
+    {
+     "sens": "Excuses ou supplique ; parfois évité, car associé aux traditions chrétiennes ou asiatiques.",
+     "region": "Monde arabe",
+     "regionCle": "arabe",
+     "portee": "regional"
+    },
+    {
+     "sens": "Remerciement ou excuse, sans dimension religieuse.",
+     "region": "Japon, Corée du Sud",
+     "regionCle": "asie",
+     "portee": "regional"
+    }
+   ],
+   "portee": "regional",
+   "recherche": "mains jointes geste excuses ou supplique ; parfois evite, car associe aux traditions chretiennes ou asiatiques. remerciement ou excuse, sans dimension religieuse. monde arabe japon, coree du sud"
+  }
+ ]
+}
