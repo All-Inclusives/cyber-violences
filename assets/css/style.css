@@ -8216,3 +8216,59 @@ body.mode-presentation .deck__scene {
 
 .renvoi-algospeak { margin-top: 18px; font-size: 0.92rem; color: var(--gris); }
 .renvoi-algospeak a { font-weight: 700; }
+
+/* --- Nuage d'emojis ------------------------------------------------------- */
+.emoji-nuage-cadre {
+  position: relative;
+  border-radius: var(--r-xl);
+  border: 1px solid var(--bord);
+  background:
+    radial-gradient(circle at 15% 18%, rgb(249 200 70 / 14%), transparent 44%),
+    radial-gradient(circle at 86% 82%, rgb(99 65 155 / 11%), transparent 46%),
+    #fff;
+  box-shadow: var(--ombre-1);
+  overflow: hidden;
+  margin-bottom: 26px;
+}
+.emoji-nuage {
+  position: relative;
+  width: 100%;
+  height: clamp(320px, 36vw, 460px);
+}
+.emoji-nuage__mot {
+  position: absolute;
+  padding: 0.05em;
+  line-height: 1;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transform-origin: center;
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+  transition: transform 0.2s var(--ease), filter 0.2s var(--ease);
+}
+.emoji-nuage__mot:hover,
+.emoji-nuage__mot:focus-visible {
+  transform: scale(1.22);
+  filter: saturate(1.12);
+  z-index: 5;
+}
+.emoji-nuage__pied {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  padding: 0 clamp(14px, 2vw, 20px) clamp(12px, 2vw, 16px);
+  font-size: 0.82rem;
+  color: var(--gris);
+}
+.emoji.est-flash {
+  outline: 3px solid var(--jaune);
+  outline-offset: 3px;
+  box-shadow: 0 10px 30px rgb(249 200 70 / 32%);
+}
+@media (max-width: 780px) {
+  .emoji-nuage {
+    height: clamp(300px, 92vw, 420px);
+  }
+}

@@ -206,6 +206,130 @@
     });
   }
 
+  /* ----------------------------------------------------------- nuage d'emojis */
+
+  var nuage = document.getElementById("emoji-nuage");
+  var boutonBrasser = document.getElementById("brasser");
+
+  function chevauche(a, b) {
+    return !(a.x + a.w < b.x || b.x + b.w < a.x || a.y + a.h < b.y || b.y + b.h < a.y);
+  }
+
+  function melanger(liste) {
+    var copie = liste.slice();
+    for (var i = copie.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tampon = copie[i];
+      copie[i] = copie[j];
+      copie[j] = tampon;
+    }
+    return copie;
+  }
+
+  function placerNuage() {
+    if (!nuage || !donnees.length) return;
+    var largeur = nuage.clientWidth;
+    var hauteur = nuage.clientHeight;
+    if (!largeur || !hauteur) return;
+
+    nuage.innerHTML = "";
+    var rects = [];
+
+    // Les symboles qui ont le plus de sens sont placés en premier, donc au centre.
+    var ordre = melanger(donnees).sort(function (a, b) {
+      return b.usages.length - a.usages.length;
+    });
+
+    ordre.forEach(function (e) {
+      var base =
+        32 + 9 * (Math.min(e.usages.length, 3) - 1) + (e.portee === "global" ? 9 : 0);
+      var place = null;
+      var taille = base;
+      var w = 0;
+      var h = 0;
+
+      for (var essai = 0; essai < 6 && !place; essai++) {
+        w = taille * 1.15;
+        h = taille * 1.15;
+        for (var k = 0; k < 2400; k++) {
+          var t = k * 0.11;
+          var rayon = 1.05 * t;
+          var cx = largeur / 2 + Math.cos(t) * rayon * (largeur / hauteur) * 0.62;
+          var cy = hauteur / 2 + Math.sin(t) * rayon * 0.62;
+          var r = { x: cx - w / 2 - 2, y: cy - h / 2 - 2, w: w + 4, h: h + 4 };
+          if (r.x < 6 || r.y < 6 || r.x + r.w > largeur - 6 || r.y + r.h > hauteur - 6) {
+            continue;
+          }
+          var collision = false;
+          for (var m = 0; m < rects.length; m++) {
+            if (chevauche(r, rects[m])) {
+              collision = true;
+              break;
+            }
+          }
+          if (!collision) {
+            place = { x: r.x, y: r.y };
+            rects.push(r);
+            break;
+          }
+        }
+        if (!place) {
+          taille *= 0.86;
+        }
+      }
+
+      if (!place) return;
+
+      var bouton = document.createElement("button");
+      bouton.type = "button";
+      bouton.className = "emoji-nuage__mot";
+      bouton.style.left = place.x + "px";
+      bouton.style.top = place.y + "px";
+      bouton.style.fontSize = taille.toFixed(1) + "px";
+      bouton.textContent = e.glyphe;
+      bouton.setAttribute("aria-label", e.nom + " — voir sa fiche");
+      bouton.setAttribute("data-id", e.id);
+      nuage.appendChild(bouton);
+    });
+  }
+
+  function allerCarte(id) {
+    var carte = grille.querySelector('.emoji[data-id="' + id + '"]');
+    if (!carte) {
+      theme = "tout";
+      region = "tout";
+      requete = "";
+      if (champ) champ.value = "";
+      etatPastilles(zoneThemes, "tout");
+      etatPastilles(zoneRegions, "tout");
+      filtrer();
+      carte = grille.querySelector('.emoji[data-id="' + id + '"]');
+    }
+    if (!carte) return;
+    carte.scrollIntoView({ behavior: "smooth", block: "center" });
+    carte.classList.add("est-flash");
+    setTimeout(function () {
+      carte.classList.remove("est-flash");
+    }, 2000);
+  }
+
+  if (nuage) {
+    nuage.addEventListener("click", function (ev) {
+      var bouton = ev.target.closest(".emoji-nuage__mot");
+      if (bouton) allerCarte(bouton.getAttribute("data-id"));
+    });
+  }
+
+  if (boutonBrasser) {
+    boutonBrasser.addEventListener("click", placerNuage);
+  }
+
+  var minuteurNuage;
+  window.addEventListener("resize", function () {
+    clearTimeout(minuteurNuage);
+    minuteurNuage = setTimeout(placerNuage, 180);
+  });
+
   fetch("data/emojis.json")
     .then(function (r) {
       return r.json();
@@ -235,6 +359,8 @@
       }
 
       filtrer();
+      placerNuage();
+      setTimeout(placerNuage, 350);
     })
     .catch(function () {
       grille.innerHTML =

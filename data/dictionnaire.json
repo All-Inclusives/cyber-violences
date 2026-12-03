@@ -339,16 +339,15 @@
    "id": "algospeak",
    "categorie": "pratique",
    "terme": "Algospeak",
-   "termeSource": "Algospeak (parfois écrit « algoleak »)",
-   "alias": "Argot algorithmique, langage codé, algoleak",
+   "termeSource": "Algospeak",
+   "alias": "Argot algorithmique, langage codé",
    "mot": "Algospeak",
    "trad": "Langage codé pour contourner la modération",
    "definition": "Ensemble de procédés — mots déformés, emojis détournés, périphrases — qui permettent de dire ce que la modération automatique d’une plateforme interdit, sans déclencher le filtre. Le mot vient de l’anglais algorithm et speak.",
    "exemple": "« Porn » devient « corn » (épi de maïs), « sexe » devient « seggs », une agression sexuelle se dit avec un rond violet. Le filtre voit un légume ; les adolescents voient le sens.",
    "conseils": "Un emoji isolé ne prouve rien : c’est la répétition, l’association de plusieurs symboles et le contexte qui donnent le sens. L’algospeak n’est pas une preuve de harcèlement, c’est un signal à regarder de plus près — et une raison de parler.",
    "reflexes": "Si un adulte te demande ce que veut dire un symbole que tu envoies, ne le prends pas comme un interrogatoire : expliquer le contexte vaut mieux que nier.",
-   "note": "La formule « algoleak » circule, mais elle n’est pas attestée : le terme reconnu est algospeak. « AlgoLeak » désigne par ailleurs un appareil industriel de détection de fuites d’air.",
-   "recherche": "algospeak algoleak argot algorithmique langage code emoji contourner la moderation porn corn seggs filtre"
+   "recherche": "algospeak argot algorithmique langage codé emoji contourner la modération porn corn seggs filtre"
   },
   {
    "id": "ban-ip",
